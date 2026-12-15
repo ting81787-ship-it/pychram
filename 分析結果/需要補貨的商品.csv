@@ -1,0 +1,466 @@
+﻿Product_ID,Product_Name,Catagory,Supplier_ID,Supplier_Name,Stock_Quantity,Reorder_Level,Reorder_Quantity,Unit_Price,Date_Received,Last_Order_Date,Expiration_Date,Warehouse_Location,Sales_Volume,Inventory_Turnover_Rate,Status,Inventory_Warning
+29-205-1132,Sushi Rice,Grains & Pulses,38-037-1699,Jaxnation,22,72,70,0.0,2024-08-16,2024-06-29,2024-09-19,48 Del Sol Trail,32,19,Discontinued,需要補貨
+40-681-9981,Arabica Coffee,Beverages,54-470-2479,Feedmix,45,77,2,0.0,2024-11-01,2024-05-29,2024-05-08,36 3rd Place,85,1,Discontinued,需要補貨
+06-955-3428,Black Rice,Grains & Pulses,54-031-2945,Vinder,30,38,83,0.0,2024-08-03,2024-06-10,2024-09-22,3296 Walton Court,31,34,Backordered,需要補貨
+71-594-6552,Long Grain Rice,Grains & Pulses,63-492-7603,Brightbean,12,59,62,0.0,2024-12-08,2025-02-19,2024-04-17,3 Westerfield Crossing,95,99,Active,需要補貨
+39-629-5554,Egg (Goose),Dairy,67-679-4930,Muxo,44,90,17,0.0,2025-02-03,2024-04-09,2025-02-05,267 International Plaza,21,91,Discontinued,需要補貨
+51-469-4611,Long Grain Rice,Grains & Pulses,62-029-0827,Fivebridge,62,81,91,0.0,2024-12-18,2024-05-24,2025-01-07,04776 Saint Paul Park,100,42,Discontinued,需要補貨
+42-220-9305,White Sugar,Grains & Pulses,56-092-7992,Zooxo,91,98,6,0.0,2024-10-19,2024-12-11,2024-10-14,61932 Cascade Crossing,100,20,Backordered,需要補貨
+75-094-1179,Rye Bread,Bakery,57-615-0729,Vitz,26,79,31,0.0,2024-12-13,2025-02-09,2024-07-18,13 Forest Run Place,47,41,Discontinued,需要補貨
+55-936-2406,Bread Flour,Grains & Pulses,29-689-5014,Mynte,27,93,88,0.0,2024-11-16,2024-03-09,2024-04-05,52691 8th Drive,66,13,Active,需要補貨
+82-041-7211,Swiss Cheese,Dairy,03-615-0558,Reallinks,49,49,26,0.0,2024-09-10,2024-05-19,2024-07-01,285 1st Park,78,61,Discontinued,需要補貨
+48-414-6162,Arabica Coffee,Beverages,10-060-8515,Skivee,55,93,84,0.0,2024-05-29,2024-11-08,2024-05-05,17780 Lindbergh Junction,46,84,Active,需要補貨
+66-627-9752,Trout,Seafood,87-839-6400,Jabbertype,49,73,48,0.0,2024-08-17,2024-10-01,2024-09-03,08 Randy Junction,52,62,Active,需要補貨
+78-614-4402,Green Beans,Fruits & Vegetables,51-014-4287,Gigazoom,81,99,28,0.0,2024-09-30,2025-02-14,2024-04-25,37 Browning Trail,20,85,Discontinued,需要補貨
+40-795-0753,Raw Sugar,Grains & Pulses,47-183-4911,Mydo,31,43,80,0.0,2024-05-28,2025-02-22,2024-05-30,66879 Susan Place,46,78,Backordered,需要補貨
+79-741-0770,Mushrooms,Fruits & Vegetables,67-771-7656,Photospace,72,87,39,0.0,2024-06-24,2025-02-24,2024-03-17,91 Kinsman Terrace,94,57,Active,需要補貨
+76-340-4432,Cucumber,Fruits & Vegetables,79-915-4185,Brainverse,19,36,72,0.0,2024-05-03,2024-03-28,2024-03-06,157 David Center,31,81,Backordered,需要補貨
+38-732-7667,Pineapple,Fruits & Vegetables,88-663-3393,Photojam,18,52,22,0.0,2024-08-23,2024-10-13,2024-09-28,3645 Ridge Oak Drive,42,32,Backordered,需要補貨
+04-240-2226,Olive Oil,Oils & Fats,65-842-6819,Kamba,47,48,73,0.0,2024-08-13,2024-06-28,2024-03-05,504 Green Park,42,51,Discontinued,需要補貨
+70-612-2531,Pineapple,Fruits & Vegetables,94-217-4781,Flipbug,48,48,39,0.0,2024-03-17,2025-01-25,2024-10-30,4 Raven Drive,51,50,Discontinued,需要補貨
+26-161-6692,Zucchini,Fruits & Vegetables,61-796-7912,Kare,61,90,26,0.0,2024-12-22,2024-09-07,2024-09-19,70001 Vahlen Lane,79,84,Discontinued,需要補貨
+43-893-5408,Short Grain Rice,Grains & Pulses,25-414-2945,Snaptags,60,90,85,0.0,2025-01-21,2024-03-20,2024-08-24,6 Orin Place,47,9,Discontinued,需要補貨
+11-316-8405,Mango,Fruits & Vegetables,50-918-1373,Twitternation,24,55,51,0.0,2024-04-26,2025-02-24,2024-11-25,108 Morning Center,39,15,Discontinued,需要補貨
+43-693-2092,Butter,Dairy,19-469-9841,Kayveo,51,100,70,0.0,2024-04-30,2024-10-21,2024-09-22,76 Toban Plaza,40,21,Discontinued,需要補貨
+90-230-9767,Long Grain Rice,Grains & Pulses,70-515-9048,Voonyx,67,88,32,0.0,2024-04-06,2024-05-01,2024-11-17,00397 Bay Terrace,66,42,Discontinued,需要補貨
+05-334-2923,Bread Flour,Grains & Pulses,41-772-6271,Browsezoom,14,74,71,0.0,2024-08-18,2024-11-22,2024-05-16,8 Surrey Pass,37,22,Discontinued,需要補貨
+70-854-6891,Sourdough Bread,Bakery,79-575-9351,Flashspan,41,84,90,0.0,2025-01-28,2024-11-28,2024-11-12,24045 Bluestem Point,42,65,Active,需要補貨
+40-751-8635,Pineapple,Fruits & Vegetables,48-878-3021,Yamia,44,80,84,0.0,2024-08-30,2024-10-17,2024-03-05,3 Ronald Regan Center,96,68,Discontinued,需要補貨
+36-918-2937,Green Coffee,Beverages,53-844-0478,Kwinu,62,89,18,0.0,2024-03-12,2025-02-12,2024-11-28,90865 Sherman Court,35,36,Active,需要補貨
+69-468-5468,Sourdough Bread,Bakery,37-099-6976,Vinte,59,78,6,0.0,2024-11-03,2024-06-10,2024-11-26,72083 Acker Crossing,32,3,Active,需要補貨
+11-581-9869,Carrot,Fruits & Vegetables,22-867-3079,Avaveo,51,60,98,0.0,2024-05-01,2024-12-12,2024-09-26,44801 Myrtle Center,44,95,Discontinued,需要補貨
+55-697-5242,Ricotta Cheese,Dairy,74-726-0855,Shufflebeat,51,53,88,0.0,2025-01-31,2024-06-30,2024-09-24,19112 Little Fleur Road,54,59,Discontinued,需要補貨
+66-993-4234,Cucumber,Fruits & Vegetables,15-852-0491,Gigazoom,13,60,100,0.0,2024-07-18,2025-01-16,2024-06-24,22 Dexter Trail,44,32,Backordered,需要補貨
+87-762-1317,Mozzarella Cheese,Dairy,58-474-3510,Dazzlesphere,45,63,75,0.0,2025-01-28,2024-11-20,2025-02-09,9305 Warrior Way,83,5,Discontinued,需要補貨
+81-844-2979,Broccoli,Fruits & Vegetables,02-575-7332,Realblab,73,87,46,0.0,2024-09-24,2025-01-15,2024-05-11,16 Elgar Point,47,67,Discontinued,需要補貨
+26-010-9519,Trout,Seafood,28-837-4164,Blogtag,29,72,96,0.0,2024-05-03,2024-11-26,2025-01-09,4508 Shopko Trail,85,52,Active,需要補貨
+65-464-5070,Heavy Cream,Dairy,01-517-7793,Ntags,12,60,73,0.0,2025-02-03,2024-03-16,2024-09-01,00 Luster Alley,20,35,Discontinued,需要補貨
+88-746-9468,Onion,Fruits & Vegetables,06-159-1957,Skiba,35,92,74,0.0,2024-11-25,2025-02-03,2024-11-14,82737 Ryan Place,76,32,Active,需要補貨
+39-232-5341,Arborio Rice,Grains & Pulses,23-319-2681,Feedmix,20,34,74,0.0,2024-09-21,2024-10-24,2025-02-15,05433 Towne Terrace,50,83,Discontinued,需要補貨
+12-239-9399,Potato,Fruits & Vegetables,53-584-1853,Tagtune,28,40,27,0.0,2024-12-14,2024-07-29,2024-10-27,924 La Follette Alley,30,56,Active,需要補貨
+75-080-4909,Corn Oil,Oils & Fats,34-726-5887,Tagopia,20,55,15,0.0,2024-12-09,2024-04-12,2024-09-09,7 Gateway Center,86,61,Backordered,需要補貨
+70-815-4015,Butter Biscuit,Bakery,89-134-9717,Ozu,38,93,61,0.0,2024-12-10,2024-07-15,2024-08-30,175 Sycamore Circle,67,100,Active,需要補貨
+13-844-2178,Sardines,Seafood,66-832-1802,Browsetype,44,67,48,0.0,2024-09-05,2024-09-21,2024-03-24,86207 Tennyson Parkway,90,11,Active,需要補貨
+20-022-3173,Bread Flour,Grains & Pulses,54-188-1006,Mydeo,21,63,65,0.0,2024-10-08,2024-11-10,2025-02-22,81878 Nobel Point,38,73,Discontinued,需要補貨
+82-395-5070,Chocolate Biscuit,Bakery,01-801-9502,Vidoo,75,81,17,0.0,2024-07-09,2025-02-17,2025-02-20,43442 Homewood Street,69,38,Active,需要補貨
+14-305-5348,Cheese,Dairy,71-092-6845,Shuffledrive,53,63,2,0.0,2024-08-02,2024-10-12,2024-03-20,19 Shoshone Circle,56,95,Active,需要補貨
+82-243-3180,Palm Oil,Oils & Fats,18-631-1458,Zooxo,43,63,80,0.0,2024-06-23,2024-07-31,2025-02-11,97 Sunnyside Court,33,96,Discontinued,需要補貨
+11-733-1756,Rice Flour,Grains & Pulses,27-970-8649,Mynte,52,81,53,0.0,2024-08-28,2024-11-27,2025-02-24,127 Eliot Road,95,88,Backordered,需要補貨
+80-988-4653,Zucchini,Fruits & Vegetables,02-272-0535,Livetube,43,66,85,0.0,2024-04-20,2024-09-14,2024-04-19,8 Russell Pass,66,65,Discontinued,需要補貨
+60-343-7973,Multigrain Bread,Bakery,06-303-4127,Zoombox,56,86,23,0.0,2024-04-15,2024-04-29,2024-04-09,85408 Toban Crossing,67,56,Backordered,需要補貨
+67-710-5120,Bread Flour,Grains & Pulses,00-131-9278,Skynoodle,84,92,18,0.0,2024-10-29,2024-12-29,2024-02-25,978 Shasta Lane,92,69,Active,需要補貨
+55-522-8242,Whipped Cream,Dairy,48-884-5431,Feedbug,29,36,40,0.0,2024-11-08,2024-03-30,2024-09-07,7 Spohn Avenue,60,96,Backordered,需要補貨
+62-509-0666,Almond Flour,Grains & Pulses,16-419-1419,Brainverse,13,88,7,0.0,2024-07-28,2024-05-15,2024-07-03,1468 Meadow Vale Court,24,21,Backordered,需要補貨
+64-478-4745,Lemon,Fruits & Vegetables,36-780-8625,Mydo,63,81,94,0.0,2024-06-04,2024-04-20,2024-11-19,208 Miller Court,56,2,Active,需要補貨
+31-969-4614,Arabica Coffee,Beverages,83-104-8425,Voomm,62,89,6,0.0,2024-09-08,2024-06-06,2025-01-15,993 Kensington Drive,23,11,Discontinued,需要補貨
+61-827-4098,Cod,Seafood,34-850-0377,Devbug,23,42,87,0.0,2025-02-01,2024-07-15,2024-03-24,29992 Warrior Center,63,5,Backordered,需要補貨
+36-636-4873,Black Rice,Grains & Pulses,11-098-3982,Wikivu,86,100,74,0.0,2024-03-25,2025-01-17,2024-05-30,451 Grim Hill,80,94,Active,需要補貨
+98-556-5323,Pomegranate,Fruits & Vegetables,21-490-8051,Dynabox,60,61,2,0.0,2024-05-13,2024-08-12,2024-08-27,005 Tomscot Hill,96,50,Active,需要補貨
+19-047-4239,Peach,Fruits & Vegetables,11-146-9880,Quire,47,72,73,0.0,2024-05-21,2024-03-30,2024-04-30,7 West Street,93,27,Backordered,需要補貨
+15-907-3681,Plum,Fruits & Vegetables,72-931-9828,Brainsphere,20,42,21,0.0,2024-11-28,2025-01-27,2025-02-20,21633 Sycamore Center,61,25,Discontinued,需要補貨
+75-029-9003,Sourdough Bread,Bakery,61-917-4271,Eadel,34,42,86,0.0,2024-05-16,2024-10-07,2024-04-01,19180 Hagan Parkway,28,23,Discontinued,需要補貨
+70-149-6756,Heavy Cream,Dairy,97-150-9199,Skynoodle,14,99,97,0.0,2024-04-21,2025-01-06,2024-06-26,6 Messerschmidt Place,28,45,Discontinued,需要補貨
+29-896-7926,White Rice,Grains & Pulses,86-400-4155,Centidel,20,20,56,0.0,2025-01-06,2024-06-01,2024-05-06,80930 Briar Crest Point,62,69,Backordered,需要補貨
+04-542-3863,Bread Flour,Grains & Pulses,55-952-9832,Eidel,34,46,45,0.0,2024-10-09,2024-12-11,2024-12-22,403 Loomis Way,49,25,Backordered,需要補貨
+90-737-0044,Black Rice,Grains & Pulses,39-339-3869,Bubblemix,79,98,97,0.0,2024-12-10,2025-01-17,2024-05-17,92321 Nelson Trail,26,21,Backordered,需要補貨
+87-791-5803,Tuna,Seafood,89-843-0880,Meemm,25,44,96,0.0,2024-07-04,2024-03-09,2024-09-01,8 Fremont Circle,36,16,Active,需要補貨
+51-572-5497,Orange,Fruits & Vegetables,43-035-3382,Kanoodle,15,44,88,0.0,2024-08-31,2025-02-13,2024-04-28,9516 Burrows Circle,56,12,Discontinued,需要補貨
+28-840-6096,Pomegranate,Fruits & Vegetables,15-444-8224,Flipopia,19,65,48,0.0,2024-09-09,2025-02-14,2024-09-12,92655 Pond Park,59,53,Discontinued,需要補貨
+44-538-3366,Tuna,Seafood,33-898-6242,Realbridge,58,77,96,0.0,2024-09-11,2024-04-17,2024-03-30,46 Cardinal Way,25,17,Discontinued,需要補貨
+51-459-5630,Sour Cream,Dairy,29-567-3732,Skyvu,11,30,4,0.0,2024-08-02,2024-09-29,2024-12-14,805 Center Parkway,84,4,Active,需要補貨
+42-887-6557,Long Grain Rice,Grains & Pulses,49-092-2735,Geba,26,82,19,0.0,2024-09-23,2024-07-10,2024-03-30,61224 Northridge Avenue,76,88,Active,需要補貨
+43-703-9939,Pineapple,Fruits & Vegetables,69-928-4929,Bubblemix,55,91,35,0.0,2024-05-08,2024-05-22,2025-02-17,4 Sundown Place,81,19,Active,需要補貨
+88-069-5486,Cod,Seafood,95-878-1614,Buzzshare,31,87,19,0.0,2024-05-23,2024-07-13,2024-05-01,01330 Sheridan Way,41,10,Active,需要補貨
+74-845-3299,Green Tea,Beverages,21-792-1000,Oyoyo,63,92,26,0.0,2024-08-18,2025-02-12,2024-04-29,2 Petterle Road,93,99,Active,需要補貨
+73-561-2867,Sourdough Bread,Bakery,60-386-5077,Eayo,12,86,98,0.0,2024-10-10,2024-06-29,2024-09-29,7444 Saint Paul Circle,75,86,Discontinued,需要補貨
+19-967-0632,Short Grain Rice,Grains & Pulses,90-445-1753,Yombu,53,86,54,0.0,2024-08-14,2025-02-04,2024-11-06,6990 Kings Place,44,3,Discontinued,需要補貨
+71-085-4290,Cucumber,Fruits & Vegetables,26-593-3478,Eire,31,98,72,0.0,2024-08-26,2024-10-07,2024-12-04,2 Basil Street,91,29,Active,需要補貨
+48-957-6116,Eggplant,Fruits & Vegetables,34-334-6888,Topicstorm,31,44,9,0.0,2024-05-30,2024-05-16,2024-08-05,938 Hanover Point,46,9,Discontinued,需要補貨
+83-917-7384,Garlic,Fruits & Vegetables,84-923-5086,Tavu,76,97,20,0.0,2024-03-27,2024-08-24,2024-05-11,3 Ilene Terrace,52,82,Discontinued,需要補貨
+26-031-8070,Vegetable Oil,Oils & Fats,11-096-4003,Trudeo,57,99,23,0.0,2024-07-25,2024-05-25,2024-04-19,5414 Linden Point,89,21,Backordered,需要補貨
+03-149-9760,Whipped Cream,Dairy,08-141-2402,Yotz,92,99,93,0.0,2025-02-19,2024-07-13,2024-03-26,554 Eliot Point,43,90,Discontinued,需要補貨
+24-364-3341,Egg (Turkey),Dairy,13-290-8513,Topiclounge,44,84,63,0.0,2024-07-29,2024-04-11,2024-09-25,120 Gale Circle,51,67,Discontinued,需要補貨
+80-374-5711,Herbal Tea,Beverages,77-566-9826,Browsecat,48,77,81,0.0,2025-01-28,2024-10-05,2024-12-07,13 Bluejay Way,70,74,Backordered,需要補貨
+76-325-9093,Sesame Oil,Oils & Fats,67-922-3399,Feedbug,27,92,56,0.0,2024-04-18,2024-10-19,2024-12-18,01471 Burrows Lane,29,32,Discontinued,需要補貨
+30-429-2162,Black Rice,Grains & Pulses,05-100-7102,Npath,34,96,76,0.0,2024-10-03,2024-12-06,2025-01-15,6382 Anniversary Pass,90,34,Discontinued,需要補貨
+53-446-8243,Orange,Fruits & Vegetables,51-666-7174,Skipfire,41,94,4,0.0,2025-02-04,2024-07-26,2024-04-23,757 Grasskamp Drive,88,92,Discontinued,需要補貨
+98-235-2711,Asparagus,Fruits & Vegetables,23-052-4744,Devpoint,22,40,7,0.0,2024-09-12,2024-12-31,2025-01-26,5 Transport Pass,98,60,Active,需要補貨
+97-040-3822,Swiss Cheese,Dairy,78-459-1417,Gevee,50,99,73,0.0,2024-05-12,2024-08-23,2024-05-17,42 Clemons Terrace,42,1,Backordered,需要補貨
+10-002-6494,Mango,Fruits & Vegetables,47-509-7282,Meevee,89,92,62,0.0,2024-03-02,2024-07-08,2024-11-11,48 Vahlen Place,46,11,Backordered,需要補貨
+87-097-5691,Robusta Coffee,Beverages,26-213-7885,Photofeed,62,78,97,0.0,2024-04-08,2024-08-29,2024-03-26,236 Gateway Lane,62,97,Discontinued,需要補貨
+46-931-6897,Cream,Dairy,22-946-8052,Meevee,29,32,26,0.0,2024-09-21,2024-06-15,2024-09-15,44 Kensington Road,64,85,Discontinued,需要補貨
+58-182-6781,Oatmeal Biscuit,Bakery,75-328-1709,Pixope,34,55,22,0.0,2024-10-11,2024-06-29,2024-11-15,86 Maryland Junction,77,85,Active,需要補貨
+06-706-6490,Green Tea,Beverages,85-670-6379,Tanoodle,15,66,85,0.0,2024-10-18,2024-07-03,2024-03-15,443 Browning Terrace,60,40,Backordered,需要補貨
+18-199-5799,Cheddar Cheese,Dairy,76-870-2139,Jayo,40,81,40,0.0,2024-10-09,2024-04-28,2024-10-30,87784 Blaine Way,40,48,Backordered,需要補貨
+00-357-2313,Avocado Oil,Oils & Fats,93-619-6639,Quamba,10,86,23,0.0,2024-06-29,2024-11-26,2024-12-13,0 Oxford Crossing,24,52,Backordered,需要補貨
+83-704-6367,Arabica Coffee,Beverages,41-628-8713,Feedmix,21,87,12,0.0,2024-11-17,2024-09-02,2024-09-07,298 Corry Plaza,20,38,Discontinued,需要補貨
+38-417-4656,White Sugar,Grains & Pulses,57-202-5756,Dazzlesphere,24,69,2,0.0,2024-10-05,2024-04-13,2024-12-23,1309 Elka Junction,20,20,Backordered,需要補貨
+53-080-8252,Sourdough Bread,Bakery,73-744-7022,Thoughtstorm,30,85,21,0.0,2024-12-19,2024-09-24,2024-11-20,2 Grayhawk Junction,32,83,Discontinued,需要補貨
+14-681-7035,White Tea,Beverages,01-308-0960,Voolith,36,90,57,0.0,2024-12-11,2024-08-07,2024-05-18,95261 Morningstar Way,35,68,Backordered,需要補貨
+84-198-7276,Peanut Oil,Oils & Fats,34-158-6684,Eidel,60,88,65,0.0,2024-08-29,2025-01-16,2024-06-15,6 Harbort Hill,94,15,Active,需要補貨
+63-822-5278,Pomegranate,Fruits & Vegetables,27-636-1606,Kamba,14,66,1,0.0,2024-08-13,2024-12-13,2024-02-27,5900 Vahlen Avenue,86,15,Backordered,需要補貨
+01-439-6231,Sunflower Oil,Oils & Fats,08-490-1714,Skidoo,88,100,17,0.0,2024-12-11,2024-10-28,2024-12-09,8 Spaight Circle,25,28,Discontinued,需要補貨
+70-587-1204,Black Rice,Grains & Pulses,41-399-9203,Reallinks,68,68,97,0.0,2024-07-08,2024-07-15,2024-06-23,2446 Anhalt Way,37,31,Discontinued,需要補貨
+97-710-2449,Rye Bread,Bakery,39-676-9308,Tanoodle,28,94,80,0.0,2024-05-23,2025-01-23,2024-06-19,0 Miller Pass,31,1,Backordered,需要補貨
+51-462-0747,Lime,Fruits & Vegetables,40-417-9838,Vinder,21,30,32,0.0,2025-01-22,2025-02-07,2024-03-10,453 Dryden Park,43,54,Backordered,需要補貨
+90-492-0564,Pomegranate,Fruits & Vegetables,18-085-1667,Shuffledrive,92,96,56,0.0,2024-11-18,2024-06-25,2024-07-20,54 Pawling Crossing,32,22,Discontinued,需要補貨
+73-118-1117,Olive Oil,Oils & Fats,55-557-8544,Layo,52,88,55,0.0,2024-05-27,2024-05-05,2024-11-13,482 Green Center,100,46,Discontinued,需要補貨
+60-285-3783,Mushrooms,Fruits & Vegetables,58-827-9061,Youfeed,51,62,95,0.0,2024-04-07,2024-03-28,2025-01-15,37973 Parkside Junction,52,21,Active,需要補貨
+00-215-7434,Egg (Goose),Dairy,85-272-3969,Quatz,14,63,74,0.0,2024-04-28,2025-02-19,2024-11-28,389 Ridgeway Park,59,63,Backordered,需要補貨
+08-703-1382,Peach,Fruits & Vegetables,29-975-3449,Wikizz,40,53,7,0.0,2025-02-21,2024-03-06,2024-06-21,082 Clove Plaza,70,20,Backordered,需要補貨
+65-282-0419,White Tea,Beverages,85-932-1011,Feedbug,50,100,91,0.0,2024-12-28,2024-07-17,2024-12-05,509 Waywood Center,29,31,Active,需要補貨
+87-675-1506,Strawberries,Fruits & Vegetables,21-697-8128,Skalith,31,89,7,0.0,2024-08-26,2024-12-07,2024-05-21,60241 Portage Point,46,54,Discontinued,需要補貨
+72-066-4597,Broccoli,Fruits & Vegetables,97-994-0773,Zoovu,31,54,52,0.0,2025-02-20,2024-12-08,2024-12-13,03 Fisk Alley,69,77,Active,需要補貨
+31-627-6025,White Bread,Bakery,17-084-8551,Ozu,56,62,64,0.0,2024-08-22,2024-09-03,2025-01-20,44638 Corscot Lane,56,73,Backordered,需要補貨
+15-762-1058,Lime,Fruits & Vegetables,32-914-1424,Tazz,29,83,91,0.0,2024-11-29,2025-02-07,2025-01-04,083 Mccormick Park,81,53,Backordered,需要補貨
+48-193-1199,Canola Oil,Oils & Fats,63-924-5144,Omba,46,51,92,0.0,2024-05-07,2024-12-24,2024-06-09,339 Paget Place,47,25,Discontinued,需要補貨
+79-400-6216,Mozzarella Cheese,Dairy,83-361-7509,Devpoint,16,56,13,0.0,2025-02-10,2024-03-10,2024-10-02,4 Warbler Center,56,28,Discontinued,需要補貨
+80-072-8774,Tuna,Seafood,61-222-8413,Viva,89,95,41,0.0,2024-09-24,2024-07-06,2024-10-15,239 Anderson Court,76,96,Discontinued,需要補貨
+78-689-8958,White Tea,Beverages,52-744-6162,Chatterbridge,20,43,43,0.0,2025-01-07,2024-02-27,2024-03-29,04 Mesta Parkway,73,6,Active,需要補貨
+57-562-2358,Black Coffee,Beverages,22-644-6447,Quamba,37,94,76,0.0,2024-06-17,2025-01-19,2025-02-04,00 6th Parkway,94,66,Backordered,需要補貨
+16-354-8122,Digestive Biscuit,Bakery,61-604-8116,BlogXS,97,99,96,0.0,2024-04-25,2025-01-22,2024-11-27,66 Raven Pass,57,42,Backordered,需要補貨
+44-476-0390,Lemon,Fruits & Vegetables,48-562-3582,Flashspan,90,92,56,0.0,2024-07-28,2024-04-27,2024-03-14,022 Pierstorff Point,71,13,Active,需要補貨
+99-137-1730,Bread Flour,Grains & Pulses,65-797-3468,Skyndu,62,79,23,0.0,2024-07-22,2024-02-28,2024-10-18,4105 Fair Oaks Parkway,32,80,Active,需要補貨
+32-933-0329,Blueberries,Fruits & Vegetables,86-760-5412,Linklinks,23,38,54,0.0,2025-01-17,2024-07-14,2024-04-15,57150 Del Sol Alley,40,15,Active,需要補貨
+99-561-4871,Haddock,Seafood,04-786-5408,Buzzdog,17,38,93,0.0,2025-02-14,2024-08-20,2024-07-28,952 Rowland Junction,100,63,Active,需要補貨
+61-607-7622,Egg (Duck),Dairy,77-175-2969,Zoonoodle,23,38,25,0.0,2024-05-13,2025-02-21,2025-01-15,329 Helena Park,84,78,Discontinued,需要補貨
+11-745-3025,Peach,Fruits & Vegetables,54-711-1582,Oyoloo,15,27,21,0.0,2024-06-11,2025-02-21,2024-09-03,3104 Ridge Oak Hill,37,67,Backordered,需要補貨
+29-017-6255,Bell Pepper,Fruits & Vegetables,43-348-2450,Eimbee,46,64,17,0.0,2024-03-01,2025-01-06,2025-01-31,20 Pennsylvania Parkway,96,55,Discontinued,需要補貨
+69-287-9113,Zucchini,Fruits & Vegetables,20-952-0731,Jaxspan,59,91,24,0.0,2024-10-27,2024-06-29,2024-12-16,11 Golden Leaf Alley,54,87,Active,需要補貨
+34-928-2775,Coconut,Fruits & Vegetables,07-959-3210,Browseblab,19,47,25,0.0,2024-12-18,2025-02-24,2025-01-28,7945 Mayer Center,96,37,Discontinued,需要補貨
+57-394-1587,Bread Flour,Grains & Pulses,59-595-7531,Roomm,57,63,41,0.0,2024-08-25,2025-02-17,2024-10-30,561 Blue Bill Park Road,53,94,Discontinued,需要補貨
+22-895-6595,Rice Flour,Grains & Pulses,18-445-5057,Topicblab,31,32,69,0.0,2024-02-29,2024-06-04,2024-11-21,34642 Carpenter Place,38,23,Active,需要補貨
+19-214-5762,Pear,Fruits & Vegetables,88-108-3774,Gigashots,41,52,75,0.0,2024-04-06,2024-04-24,2024-10-13,7 Bonner Terrace,57,62,Backordered,需要補貨
+00-963-2193,Milk,Dairy,39-521-8484,Thoughtsphere,43,88,33,0.0,2024-07-19,2025-02-03,2024-12-23,5030 Moose Junction,84,75,Discontinued,需要補貨
+10-034-7654,Bread Flour,Grains & Pulses,27-292-4656,Zava,70,96,92,0.0,2024-04-18,2024-10-25,2024-05-28,21 Esker Way,27,58,Backordered,需要補貨
+94-190-5193,Carrot,Fruits & Vegetables,95-778-2888,Quinu,67,68,50,0.0,2024-09-23,2024-11-21,2024-04-09,24385 Prentice Plaza,67,82,Discontinued,需要補貨
+92-791-0606,Short Grain Rice,Grains & Pulses,56-050-1773,Photobean,18,62,2,0.0,2024-03-26,2024-04-28,2024-09-06,739 Grayhawk Trail,61,78,Discontinued,需要補貨
+84-629-1532,Arabica Coffee,Beverages,50-378-4320,Chatterpoint,22,89,25,0.0,2024-02-25,2024-11-27,2024-07-20,7 Sloan Park,30,62,Discontinued,需要補貨
+68-977-2498,Grapes,Fruits & Vegetables,26-222-1156,Skinix,88,99,41,0.0,2024-07-30,2024-05-20,2024-07-21,6482 Ramsey Alley,93,99,Backordered,需要補貨
+61-801-8665,Robusta Coffee,Beverages,78-283-9751,Demivee,42,88,17,0.0,2024-10-19,2024-12-06,2024-06-24,58 La Follette Park,34,51,Discontinued,需要補貨
+30-591-7275,Brown Rice,Grains & Pulses,12-431-9207,Oyondu,17,88,41,0.0,2024-10-21,2025-02-19,2025-01-18,7020 Porter Trail,45,29,Backordered,需要補貨
+83-763-5038,Buttermilk,Dairy,26-438-8349,Jatri,52,64,54,0.0,2024-11-22,2024-09-09,2024-10-23,5 Armistice Parkway,21,55,Backordered,需要補貨
+62-795-7801,Palm Oil,Oils & Fats,08-312-0872,Buzzshare,35,41,84,0.0,2024-08-17,2024-07-28,2024-11-23,94451 Arkansas Park,62,14,Backordered,需要補貨
+00-119-8780,Halibut,Seafood,14-703-2550,Jaxspan,40,81,78,0.0,2025-02-17,2024-07-16,2024-03-04,21 Sunbrook Court,39,65,Backordered,需要補貨
+28-824-9017,Trout,Seafood,93-712-3934,Flipbug,19,94,17,0.0,2024-08-22,2024-06-08,2024-06-14,4 Jay Terrace,96,74,Discontinued,需要補貨
+56-668-5370,Vegetable Oil,Oils & Fats,13-526-1392,Vimbo,70,96,21,0.0,2024-11-26,2024-09-10,2024-08-03,05686 Golden Leaf Point,100,15,Discontinued,需要補貨
+41-538-3129,Digestive Biscuit,Bakery,91-589-9007,Devshare,77,79,65,0.0,2024-09-01,2024-03-17,2024-07-31,2 Carioca Crossing,62,75,Backordered,需要補貨
+59-857-6577,Evaporated Milk,Dairy,57-569-7172,Blognation,23,100,77,0.0,2024-05-10,2024-08-10,2024-03-04,230 Tony Court,63,26,Discontinued,需要補貨
+39-315-3936,Heavy Cream,Dairy,99-034-7010,Yata,57,62,72,0.0,2025-02-21,2024-09-25,2024-08-10,850 Glacier Hill Drive,23,4,Backordered,需要補貨
+87-199-2743,Papaya,Fruits & Vegetables,54-907-6531,Demivee,59,74,100,0.0,2024-03-26,2024-09-15,2024-11-12,38695 Kenwood Circle,63,69,Active,需要補貨
+00-440-9568,Blueberries,Fruits & Vegetables,43-605-2448,Kamba,53,98,25,0.0,2024-09-23,2024-09-04,2024-12-20,052 Northland Trail,55,51,Active,需要補貨
+07-074-1196,Plum,Fruits & Vegetables,69-112-6969,Skajo,11,56,62,0.0,2024-04-14,2025-01-10,2024-10-10,27 New Castle Avenue,40,5,Backordered,需要補貨
+94-020-6982,Tuna,Seafood,72-649-3163,Thoughtstorm,25,75,27,0.0,2025-01-02,2024-10-05,2024-05-04,381 Rutledge Place,31,36,Active,需要補貨
+55-631-7937,Greek Yogurt,Dairy,79-508-5241,Avamba,26,54,90,0.0,2024-10-15,2024-06-19,2025-01-21,82 Drewry Junction,25,81,Active,需要補貨
+84-272-0790,Blueberries,Fruits & Vegetables,00-635-4638,Eidel,28,86,44,0.0,2024-05-23,2024-11-18,2024-07-29,53 Caliangt Junction,48,12,Backordered,需要補貨
+49-311-3063,Kiwi,Fruits & Vegetables,15-947-9718,Talane,47,75,53,0.0,2025-02-06,2024-10-03,2024-07-03,71 Bultman Drive,70,20,Discontinued,需要補貨
+04-277-5245,Coconut Sugar,Grains & Pulses,90-175-7764,Bubblebox,20,51,21,0.0,2024-03-19,2024-07-28,2024-06-18,911 Ridgeway Way,71,26,Backordered,需要補貨
+89-602-6755,Milk,Dairy,51-054-3811,BlogXS,74,90,26,0.0,2024-05-23,2025-02-07,2024-07-17,4 Bashford Court,24,11,Discontinued,需要補貨
+93-342-8794,Bread Flour,Grains & Pulses,93-688-1260,Realblab,84,91,86,0.0,2025-01-08,2024-12-07,2024-11-22,39102 Division Trail,83,95,Backordered,需要補貨
+83-716-2177,Halibut,Seafood,79-518-8344,Linktype,18,46,26,0.0,2024-04-10,2024-10-10,2024-09-13,26266 Esker Point,57,95,Backordered,需要補貨
+56-635-6764,Sourdough Bread,Bakery,20-257-6927,Avamba,12,59,62,0.0,2024-06-03,2025-01-16,2024-08-05,744 Green Center,75,92,Backordered,需要補貨
+65-759-3721,Butter Biscuit,Bakery,21-634-5781,Vipe,33,60,67,0.0,2024-06-16,2024-05-24,2024-12-28,315 Acker Alley,20,7,Discontinued,需要補貨
+08-725-8156,Tilapia,Seafood,32-196-4714,Flipopia,59,59,10,0.0,2024-08-18,2024-11-10,2024-03-15,73397 Steensland Circle,57,50,Active,需要補貨
+15-679-3935,Grapes,Fruits & Vegetables,35-906-1010,Jabbersphere,22,69,87,0.0,2025-02-09,2024-06-15,2025-02-20,95 Garrison Plaza,34,26,Backordered,需要補貨
+81-578-7404,Gouda Cheese,Dairy,90-177-6733,Rhyloo,67,79,98,0.0,2025-02-13,2024-08-11,2024-04-06,5989 Longview Drive,73,36,Active,需要補貨
+74-943-9034,White Bread,Bakery,15-739-5480,Tagfeed,30,91,34,0.0,2024-07-11,2024-11-18,2024-05-06,0 Saint Paul Center,97,88,Active,需要補貨
+86-330-0214,Arabica Coffee,Beverages,87-840-7803,Jayo,36,64,63,0.0,2024-03-15,2025-02-18,2024-03-30,5818 Twin Pines Place,91,35,Backordered,需要補貨
+37-246-0018,Broccoli,Fruits & Vegetables,61-907-0994,Skilith,30,59,76,0.0,2024-03-20,2025-01-14,2024-04-11,52 Alpine Crossing,61,3,Discontinued,需要補貨
+17-002-4721,Green Beans,Fruits & Vegetables,38-310-4533,Omba,31,55,5,0.0,2024-09-10,2025-02-18,2024-10-29,379 Duke Court,71,46,Active,需要補貨
+47-802-5023,Cod,Seafood,51-010-8144,Buzzster,16,20,45,0.0,2024-04-30,2024-10-18,2024-06-07,7096 Mcguire Park,81,62,Active,需要補貨
+22-319-1377,White Sugar,Grains & Pulses,82-266-1796,Skyba,14,16,93,0.0,2024-07-23,2024-03-03,2024-06-21,083 Gulseth Pass,39,30,Active,需要補貨
+57-903-6434,Tomato,Fruits & Vegetables,30-460-3122,Shuffledrive,44,67,15,0.0,2024-03-13,2024-03-10,2024-03-23,34 Linden Court,82,51,Active,需要補貨
+22-083-3347,Long Grain Rice,Grains & Pulses,01-431-7544,Yodoo,69,82,58,0.0,2024-07-07,2024-04-29,2024-04-30,38 Superior Road,34,22,Discontinued,需要補貨
+39-768-8205,Egg (Turkey),Dairy,07-987-4536,Gigabox,56,97,29,0.0,2024-02-28,2024-07-17,2024-11-29,32 Rigney Terrace,82,100,Backordered,需要補貨
+03-043-9933,Strawberries,Fruits & Vegetables,48-450-4126,Yombu,16,23,76,0.0,2024-07-21,2025-02-09,2025-02-08,884 Fieldstone Plaza,50,27,Backordered,需要補貨
+29-823-6004,Zucchini,Fruits & Vegetables,10-295-7996,Trudeo,52,79,87,0.0,2024-06-11,2024-04-04,2024-03-10,3 Lawn Park,36,100,Discontinued,需要補貨
+71-999-2404,Mango,Fruits & Vegetables,01-285-0018,Meezzy,58,58,28,0.0,2024-03-18,2024-08-05,2025-01-29,18 Warrior Circle,85,63,Active,需要補貨
+94-525-6925,Rye Bread,Bakery,31-892-6816,Kwilith,50,56,63,0.0,2024-03-27,2024-05-16,2024-09-17,667 Arkansas Circle,70,100,Discontinued,需要補貨
+08-213-2058,Sour Cream,Dairy,13-179-9553,Babblestorm,43,73,14,0.0,2024-07-28,2024-09-07,2024-08-26,33 Clarendon Hill,59,65,Active,需要補貨
+67-512-9754,Egg (Turkey),Dairy,35-941-2585,DabZ,19,100,83,0.0,2024-04-25,2024-07-21,2024-03-22,69 Orin Plaza,66,28,Discontinued,需要補貨
+45-402-0421,Swiss Cheese,Dairy,87-201-6047,Quinu,70,84,72,0.0,2024-07-20,2024-12-08,2024-07-14,36 Longview Street,71,20,Active,需要補貨
+93-166-3169,White Tea,Beverages,21-156-0102,Viva,58,81,66,0.0,2024-06-24,2025-02-13,2025-01-02,339 Crescent Oaks Plaza,85,78,Active,需要補貨
+21-718-6746,Coconut,Fruits & Vegetables,96-012-3393,Eamia,16,53,12,0.0,2024-06-11,2025-01-20,2024-06-06,277 Pawling Terrace,21,29,Discontinued,需要補貨
+47-663-5703,Basmati Rice,Grains & Pulses,52-062-2916,Kanoodle,15,49,40,0.0,2024-12-06,2024-06-14,2024-09-14,6500 Raven Drive,68,74,Discontinued,需要補貨
+34-110-1040,Bell Pepper,Fruits & Vegetables,14-427-6604,Leenti,75,85,27,0.0,2024-05-30,2024-06-09,2024-06-24,42397 Knutson Place,26,68,Discontinued,需要補貨
+43-670-8544,Orange,Fruits & Vegetables,16-656-4821,Camido,84,95,22,0.0,2024-06-20,2024-05-14,2024-10-07,3 Logan Trail,48,82,Discontinued,需要補貨
+73-567-6194,Whipped Cream,Dairy,81-927-7236,Yakitri,76,81,85,0.0,2024-03-04,2024-12-10,2024-09-08,069 Basil Center,65,68,Active,需要補貨
+83-573-4586,Sesame Oil,Oils & Fats,91-191-2324,Thoughtbeat,77,95,82,0.0,2024-04-17,2024-10-19,2024-07-18,84575 Randy Point,29,46,Backordered,需要補貨
+02-895-7781,Coconut Sugar,Grains & Pulses,23-109-2205,Tagchat,51,55,76,0.0,2025-02-19,2024-09-26,2025-01-24,2582 Autumn Leaf Park,21,13,Discontinued,需要補貨
+37-666-3902,Cauliflower,Fruits & Vegetables,58-536-6583,Meevee,19,73,60,0.0,2024-03-12,2024-08-11,2024-06-12,85276 Lakewood Gardens Alley,70,48,Backordered,需要補貨
+73-942-0508,Kale,Fruits & Vegetables,37-057-3553,Brightbean,61,100,94,0.0,2024-07-20,2025-01-14,2024-10-04,1034 2nd Point,76,2,Backordered,需要補貨
+27-881-1177,Green Tea,Beverages,64-807-5250,Skalith,34,47,99,0.0,2025-01-23,2024-07-03,2024-11-23,1223 Monument Drive,97,47,Backordered,需要補貨
+65-644-1394,Pear,Fruits & Vegetables,23-280-1300,Lazz,26,95,36,0.0,2024-07-29,2025-01-06,2025-02-10,582 Dahle Center,92,14,Active,需要補貨
+04-293-6969,Peach,Fruits & Vegetables,69-087-6645,Linktype,37,38,24,0.0,2024-06-15,2024-09-02,2024-08-20,0 Oak Valley Lane,93,32,Active,需要補貨
+40-997-2786,Yogurt,Dairy,18-743-4684,Browsecat,76,98,41,0.0,2024-11-14,2024-05-23,2024-10-14,5551 Mallory Lane,62,48,Backordered,需要補貨
+19-672-8982,Butter,Dairy,50-214-3802,Meembee,21,87,67,0.0,2025-01-03,2025-01-23,2024-03-31,285 East Plaza,64,69,Discontinued,需要補貨
+35-299-0889,Coconut Oil,Oils & Fats,16-776-9987,Gevee,33,78,79,0.0,2024-11-05,2024-07-11,2024-04-21,95 Packers Lane,60,25,Discontinued,需要補貨
+17-022-9721,Apple,Fruits & Vegetables,59-629-0798,Chatterpoint,43,63,99,0.0,2024-11-08,2024-12-13,2025-01-12,39 Dahle Alley,39,77,Discontinued,需要補貨
+88-183-5781,Whole Wheat Bread,Bakery,49-247-1217,Lazz,17,63,3,0.0,2024-08-02,2024-08-24,2024-12-27,46 Delaware Place,93,26,Backordered,需要補貨
+09-101-1740,Sushi Rice,Grains & Pulses,63-836-1262,Talane,36,81,54,0.0,2024-07-07,2024-12-20,2024-08-31,96629 Nova Plaza,73,60,Discontinued,需要補貨
+98-445-7372,Cod,Seafood,71-676-6562,Roombo,65,79,52,0.0,2024-05-12,2024-10-03,2024-05-30,8531 Manley Court,56,94,Discontinued,需要補貨
+27-757-4489,Egg (Goose),Dairy,04-456-0715,Abatz,35,78,68,0.0,2024-04-12,2025-01-19,2024-07-04,27535 Morrow Avenue,95,91,Discontinued,需要補貨
+20-325-1965,Coconut,Fruits & Vegetables,97-155-1262,Katz,56,75,13,0.0,2024-09-04,2024-04-04,2024-05-21,78884 Union Street,42,53,Backordered,需要補貨
+76-090-4411,Ricotta Cheese,Dairy,82-552-6786,Shufflester,49,94,18,0.0,2024-12-12,2024-08-10,2024-04-16,15 Loomis Avenue,38,11,Active,需要補貨
+09-622-7119,Haddock,Seafood,59-781-3399,Youtags,30,81,99,0.0,2024-07-22,2025-01-30,2024-06-15,665 Sommers Circle,99,3,Backordered,需要補貨
+45-172-7012,Papaya,Fruits & Vegetables,95-721-9228,Brightbean,20,91,12,0.0,2024-11-26,2024-12-13,2024-12-01,11 Kedzie Avenue,35,50,Active,需要補貨
+30-996-2526,Green Beans,Fruits & Vegetables,30-942-0054,Izio,86,90,39,0.0,2024-10-20,2024-02-28,2024-09-07,77 Monterey Avenue,98,85,Active,需要補貨
+71-074-6292,Sourdough Bread,Bakery,42-201-4495,Plajo,65,79,49,0.0,2024-04-02,2024-06-10,2024-10-17,338 Annamark Court,100,9,Discontinued,需要補貨
+98-909-9395,Cottage Cheese,Dairy,74-119-5491,Feedfire,67,98,92,0.0,2024-04-22,2024-08-31,2024-12-07,43 Heath Street,35,98,Backordered,需要補貨
+41-735-9837,Robusta Coffee,Beverages,35-462-7569,Devpulse,14,77,78,0.0,2024-08-02,2024-08-28,2024-09-01,2374 Chive Court,32,24,Discontinued,需要補貨
+60-343-3288,Tilapia,Seafood,22-940-6543,Vipe,85,92,66,0.0,2024-03-28,2025-01-01,2024-05-03,6 Hanover Terrace,54,85,Backordered,需要補貨
+60-456-8169,Cheddar Cheese,Dairy,54-529-4459,Oyoba,21,28,72,0.0,2025-01-28,2024-02-28,2024-02-25,710 Service Park,69,51,Backordered,需要補貨
+99-420-3592,Butter Biscuit,Bakery,88-647-5082,Quatz,22,24,94,0.0,2024-07-19,2024-07-21,2024-11-13,206 Pine View Junction,47,71,Active,需要補貨
+38-924-3007,Peas,Fruits & Vegetables,83-936-5065,Photolist,12,28,11,0.0,2024-05-18,2025-01-05,2024-04-17,6 Anthes Court,46,88,Backordered,需要補貨
+52-123-8039,Pomegranate,Fruits & Vegetables,24-087-5935,Browsebug,43,65,66,0.0,2024-12-21,2024-09-03,2025-01-16,7 Schiller Court,78,73,Backordered,需要補貨
+34-131-8805,Yogurt,Dairy,84-472-8001,Eimbee,92,92,28,0.0,2025-01-21,2024-09-10,2024-12-22,44249 Sutteridge Crossing,50,67,Discontinued,需要補貨
+28-505-8317,Watermelon,Fruits & Vegetables,61-755-4469,Digitube,23,85,94,0.0,2024-10-12,2024-07-23,2025-01-28,848 Old Gate Parkway,92,72,Backordered,需要補貨
+92-995-8689,Cheddar Cheese,Dairy,18-682-7828,Wordify,31,65,94,0.0,2024-12-03,2024-10-17,2024-03-06,1 Merchant Circle,63,7,Backordered,需要補貨
+43-164-5984,Butter,Dairy,10-008-6747,Shuffletag,36,75,35,0.0,2024-04-13,2024-06-17,2024-11-23,70862 Lighthouse Bay Junction,26,41,Discontinued,需要補貨
+11-922-3342,Black Coffee,Beverages,33-523-9077,Gabspot,24,77,32,0.0,2024-03-18,2024-06-10,2024-03-04,094 Carberry Lane,80,42,Discontinued,需要補貨
+60-550-4771,Haddock,Seafood,24-568-9517,Kwimbee,75,80,87,0.0,2024-07-06,2024-10-03,2024-08-24,1 Monica Lane,49,40,Backordered,需要補貨
+88-951-9038,Black Coffee,Beverages,14-713-5795,Youfeed,11,72,5,0.0,2024-07-08,2024-10-11,2025-02-11,5 Anderson Trail,89,4,Active,需要補貨
+08-114-3922,Anchovies,Seafood,19-418-7213,Camido,60,64,36,0.0,2024-09-02,2024-02-25,2025-02-15,709 Vidon Avenue,34,48,Discontinued,需要補貨
+51-761-6320,Egg (Goose),Dairy,28-461-1136,Youopia,43,78,85,0.0,2024-03-09,2024-08-30,2024-06-22,587 Vermont Terrace,48,98,Backordered,需要補貨
+55-803-3964,Bread Flour,Grains & Pulses,75-906-1086,Demizz,25,60,36,0.0,2025-02-16,2024-08-26,2024-10-30,149 Valley Edge Point,31,41,Backordered,需要補貨
+40-683-0283,White Sugar,Grains & Pulses,27-060-9944,Topicshots,27,64,78,0.0,2024-08-17,2024-05-04,2024-05-23,322 Birchwood Center,57,4,Active,需要補貨
+83-553-9523,Buttermilk,Dairy,89-976-4338,Zoombox,28,90,70,0.0,2024-11-05,2025-02-14,2025-01-28,84336 Haas Place,76,78,Active,需要補貨
+46-255-3073,Tilapia,Seafood,68-230-9130,Vinder,30,42,8,0.0,2024-05-02,2025-01-06,2024-07-11,57 Eastwood Junction,48,23,Active,需要補貨
+99-543-5039,Lemon,Fruits & Vegetables,63-683-7396,Livetube,65,88,20,0.0,2025-01-28,2024-11-20,2024-07-29,71796 Waubesa Terrace,89,37,Backordered,需要補貨
+83-321-7887,Egg (Duck),Dairy,70-444-9176,Yombu,44,75,72,0.0,2024-12-14,2024-11-29,2024-08-02,35598 Fuller Terrace,96,38,Discontinued,需要補貨
+43-910-2342,Plum,Fruits & Vegetables,06-569-4690,Feedspan,26,69,90,0.0,2024-12-12,2024-06-08,2024-07-19,46758 Hallows Center,47,35,Active,需要補貨
+21-633-8696,Coconut Sugar,Grains & Pulses,89-468-2696,Topiclounge,49,59,73,0.0,2024-04-18,2024-04-06,2024-05-26,08492 Gateway Terrace,93,45,Discontinued,需要補貨
+76-401-7083,Pomegranate,Fruits & Vegetables,29-156-0691,Meeveo,59,79,87,0.0,2024-09-03,2024-10-03,2024-07-31,31892 Pennsylvania Street,47,18,Active,需要補貨
+92-551-8504,Raw Sugar,Grains & Pulses,22-836-5101,Livepath,19,81,33,0.0,2024-06-29,2025-02-22,2024-12-24,461 Bluejay Circle,39,85,Backordered,需要補貨
+21-993-5632,Watermelon,Fruits & Vegetables,26-860-4618,Innotype,51,72,85,0.0,2024-03-23,2024-04-14,2024-10-23,16730 Luster Alley,23,17,Active,需要補貨
+26-134-9069,Whipped Cream,Dairy,80-068-0825,Devcast,14,87,8,0.0,2024-03-10,2024-11-11,2025-01-30,4929 Westend Point,90,14,Active,需要補貨
+76-623-7844,Egg (Quail),Dairy,84-498-3849,Vinte,29,33,88,0.0,2024-07-19,2024-08-23,2024-05-15,868 Swallow Point,50,35,Discontinued,需要補貨
+82-678-8097,Cottage Cheese,Dairy,65-403-0311,Feedmix,68,82,58,0.0,2024-04-08,2024-08-24,2024-04-05,6172 Hovde Circle,90,2,Backordered,需要補貨
+21-693-8216,Corn Oil,Oils & Fats,62-599-8388,Twinte,70,96,85,0.0,2024-02-26,2024-09-03,2024-10-27,32468 Utah Pass,34,3,Active,需要補貨
+32-987-5559,Green Tea,Beverages,01-665-0053,Zoovu,39,88,100,0.0,2024-11-25,2025-01-30,2024-05-15,7 Hallows Alley,28,18,Backordered,需要補貨
+71-436-5841,Cauliflower,Fruits & Vegetables,87-546-9674,Dynabox,87,91,94,0.0,2024-07-04,2024-09-25,2024-06-25,52 Victoria Plaza,47,4,Discontinued,需要補貨
+51-583-6029,Digestive Biscuit,Bakery,78-024-3286,Kanoodle,38,43,91,0.0,2024-04-20,2024-08-18,2025-02-18,83894 Delaware Plaza,72,64,Active,需要補貨
+11-766-8738,Watermelon,Fruits & Vegetables,96-393-1428,Jabbersphere,27,64,43,0.0,2024-11-14,2024-11-30,2024-03-22,20 Nelson Way,70,58,Discontinued,需要補貨
+15-796-3130,Rye Bread,Bakery,45-912-2948,Kwilith,50,58,78,0.0,2024-10-14,2024-04-17,2024-05-29,85 Lunder Court,83,49,Active,需要補貨
+62-100-2245,Sourdough Bread,Bakery,18-110-8314,Meevee,22,60,73,0.0,2024-07-09,2024-11-08,2024-07-12,56830 Fremont Road,62,3,Backordered,需要補貨
+74-430-8245,Peach,Fruits & Vegetables,51-213-5660,Ainyx,73,90,77,0.0,2024-02-26,2024-08-15,2024-03-06,7 Roxbury Circle,75,19,Backordered,需要補貨
+68-636-4774,Carrot,Fruits & Vegetables,40-436-0171,Gevee,18,50,77,0.0,2024-11-03,2024-08-30,2025-02-19,7744 Oxford Pass,44,19,Active,需要補貨
+37-606-0510,Milk,Dairy,09-489-6314,Jabbercube,18,64,86,0.0,2024-09-13,2024-06-09,2024-11-09,53 Homewood Alley,73,38,Active,需要補貨
+36-296-9609,Sunflower Oil,Oils & Fats,46-041-1131,Photofeed,24,35,14,0.0,2024-05-04,2024-06-24,2024-12-01,7 Rutledge Pass,91,71,Backordered,需要補貨
+06-858-5680,Sesame Oil,Oils & Fats,63-231-2829,Miboo,15,34,57,0.0,2024-08-22,2025-01-12,2025-01-16,49476 Tony Hill,49,96,Discontinued,需要補貨
+12-046-2988,Corn Oil,Oils & Fats,37-630-2250,Youbridge,17,63,66,0.0,2025-01-25,2025-01-24,2024-11-21,931 Browning Center,23,46,Backordered,需要補貨
+95-356-1566,Grapes,Fruits & Vegetables,57-204-2098,Rhynyx,13,61,77,0.0,2024-07-22,2025-02-21,2025-01-29,622 Buena Vista Trail,42,18,Backordered,需要補貨
+34-291-4939,Digestive Biscuit,Bakery,39-284-1614,Eimbee,34,49,27,0.0,2024-03-09,2024-11-24,2025-02-13,983 Sommers Circle,78,20,Discontinued,需要補貨
+35-621-2546,Swiss Cheese,Dairy,14-190-2260,Skiptube,85,89,41,0.0,2024-04-22,2024-04-07,2025-02-15,3 Fairfield Center,68,93,Discontinued,需要補貨
+21-013-3508,Cabbage,Fruits & Vegetables,64-489-8494,Meevee,12,95,49,0.0,2024-06-09,2024-06-13,2024-11-10,84305 Fair Oaks Plaza,25,23,Backordered,需要補貨
+94-697-2396,Sourdough Bread,Bakery,34-161-7429,Zoomlounge,71,97,44,0.0,2024-11-27,2024-02-26,2024-07-07,44 Thompson Terrace,58,14,Discontinued,需要補貨
+62-816-8794,Rice Flour,Grains & Pulses,56-110-5754,Photobug,15,76,81,0.0,2024-11-16,2024-06-17,2025-02-06,04 Blaine Lane,90,26,Backordered,需要補貨
+40-003-7322,White Sugar,Grains & Pulses,41-644-3129,Wordtune,13,32,79,0.0,2024-05-07,2025-02-16,2024-10-11,2693 6th Court,38,61,Discontinued,需要補貨
+50-942-2409,Peas,Fruits & Vegetables,69-472-4067,Meedoo,75,91,68,0.0,2024-10-31,2024-04-23,2024-12-10,7182 Summit Court,96,73,Backordered,需要補貨
+44-305-1866,Butter,Dairy,25-190-3172,Jayo,48,71,86,0.0,2024-04-29,2024-07-02,2024-08-29,51205 Rieder Junction,95,3,Discontinued,需要補貨
+20-405-4865,Milk,Dairy,16-019-7101,Centimia,13,39,98,0.0,2024-06-02,2024-11-05,2024-09-18,36483 Burning Wood Pass,46,46,Backordered,需要補貨
+79-428-8753,Cabbage,Fruits & Vegetables,29-521-7910,Skivee,62,79,95,0.0,2024-05-16,2024-07-06,2024-12-30,9 Holmberg Circle,34,12,Active,需要補貨
+10-626-8536,Coconut Sugar,Grains & Pulses,23-274-3305,Lazz,17,85,74,0.0,2024-05-01,2025-01-29,2024-03-30,38583 2nd Pass,76,89,Active,需要補貨
+14-489-8669,All-Purpose Flour,Grains & Pulses,28-436-5158,Wikibox,54,69,68,0.0,2024-07-24,2024-11-05,2024-05-13,21629 Burrows Pass,77,56,Discontinued,需要補貨
+74-305-1263,Green Coffee,Beverages,83-076-5024,Photobean,29,91,48,0.0,2024-10-05,2024-07-10,2024-08-16,744 Lakewood Gardens Crossing,28,40,Active,需要補貨
+53-151-5726,Grapes,Fruits & Vegetables,93-180-4005,Flipopia,37,45,62,0.0,2024-12-08,2025-01-12,2024-04-20,84239 Meadow Vale Trail,34,23,Backordered,需要補貨
+77-777-4536,Basmati Rice,Grains & Pulses,64-396-5538,Skidoo,26,67,46,0.0,2024-12-08,2024-09-12,2024-04-04,4784 Farmco Alley,54,46,Backordered,需要補貨
+97-300-7511,Egg (Duck),Dairy,47-687-2255,Katz,37,53,61,0.0,2024-04-03,2024-07-17,2024-03-21,45190 Fordem Court,90,89,Backordered,需要補貨
+10-218-2680,Egg (Turkey),Dairy,72-024-1595,Quinu,39,93,57,0.0,2024-06-04,2024-05-28,2025-01-03,6810 Aberg Junction,26,44,Backordered,需要補貨
+30-964-2694,Peas,Fruits & Vegetables,42-976-2737,Edgeclub,48,72,55,0.0,2024-09-18,2024-05-12,2024-06-30,39 Dovetail Terrace,51,41,Active,需要補貨
+17-253-5688,Greek Yogurt,Dairy,42-638-2086,Shufflester,39,55,39,0.0,2024-08-15,2024-07-07,2024-06-20,7 Hooker Way,47,59,Backordered,需要補貨
+51-934-9117,Sardines,Seafood,34-389-9922,Linklinks,30,55,4,0.0,2024-08-25,2024-07-28,2025-01-31,05944 Scott Parkway,56,31,Active,需要補貨
+72-810-9753,Sesame Oil,Oils & Fats,17-359-2527,Yotz,14,84,15,0.0,2025-01-28,2025-02-07,2024-12-12,545 Farwell Lane,51,73,Active,需要補貨
+46-622-3434,Jasmine Rice,Grains & Pulses,85-473-1534,Topdrive,17,19,74,0.0,2024-10-04,2024-12-08,2024-07-23,2 Miller Lane,58,27,Discontinued,需要補貨
+47-843-8207,Cauliflower,Fruits & Vegetables,55-838-9088,Cogilith,34,92,26,0.0,2024-09-01,2024-04-10,2024-12-27,01 Northfield Road,28,71,Active,需要補貨
+45-194-4094,Plum,Fruits & Vegetables,65-611-4749,Devcast,64,71,69,0.0,2024-10-10,2024-06-14,2024-10-10,2 Scofield Street,60,67,Active,需要補貨
+56-213-0577,Papaya,Fruits & Vegetables,72-306-8602,Kwinu,24,25,52,0.0,2024-05-25,2024-05-23,2024-09-17,851 Hollow Ridge Center,24,77,Backordered,需要補貨
+76-476-9996,Chocolate Biscuit,Bakery,88-428-6227,Photobean,37,96,82,0.0,2024-10-06,2025-01-14,2024-12-06,0 Larry Terrace,35,23,Backordered,需要補貨
+15-169-8058,Bread Flour,Grains & Pulses,14-009-8505,Feedfire,87,97,28,0.0,2024-06-12,2024-09-23,2024-04-18,26160 Independence Alley,58,21,Active,需要補貨
+37-567-3218,Almond Flour,Grains & Pulses,03-257-4437,Trilia,37,47,34,0.0,2024-07-30,2024-10-31,2024-07-20,153 Caliangt Plaza,38,89,Backordered,需要補貨
+92-455-2959,Robusta Coffee,Beverages,13-109-8639,Katz,59,62,57,0.0,2024-09-11,2024-07-16,2024-02-25,0 Ohio Hill,90,94,Backordered,需要補貨
+65-527-9488,Grapes,Fruits & Vegetables,23-482-0516,Layo,38,72,39,0.0,2024-07-10,2024-06-24,2024-10-10,23704 Algoma Park,59,8,Active,需要補貨
+07-389-5740,Egg (Quail),Dairy,72-784-3292,Skimia,34,94,69,0.0,2025-01-03,2024-03-12,2024-07-17,59 Veith Center,96,30,Backordered,需要補貨
+13-144-2169,Eggplant,Fruits & Vegetables,11-742-5033,Blogpad,25,62,11,0.0,2024-10-01,2024-12-01,2024-09-07,52 Namekagon Junction,57,98,Backordered,需要補貨
+47-866-6589,Egg (Duck),Dairy,78-203-1075,Dynazzy,41,61,69,0.0,2024-07-26,2025-02-03,2024-07-27,30880 Barnett Junction,30,100,Discontinued,需要補貨
+90-343-9640,Avocado Oil,Oils & Fats,54-919-9424,Dabtype,53,89,100,0.0,2024-07-01,2024-04-06,2024-10-06,3622 Anhalt Lane,22,83,Backordered,需要補貨
+15-562-3712,Cauliflower,Fruits & Vegetables,53-243-7800,Yakitri,33,89,15,0.0,2024-08-27,2024-06-20,2024-10-28,1 Hudson Hill,90,52,Discontinued,需要補貨
+76-070-1411,Evaporated Milk,Dairy,63-528-0643,Realcube,15,75,78,0.0,2025-02-01,2025-02-12,2025-02-14,87578 Stoughton Parkway,71,21,Discontinued,需要補貨
+61-582-7399,Apricot,Fruits & Vegetables,15-062-6342,Topiczoom,73,83,74,0.0,2024-03-29,2025-02-05,2024-07-22,8 Hanover Center,87,10,Discontinued,需要補貨
+42-674-3917,Whole Wheat Flour,Grains & Pulses,26-080-4944,Pixonyx,41,76,47,0.0,2024-09-15,2024-04-20,2024-06-06,78 Forest Dale Road,50,50,Backordered,需要補貨
+05-899-1428,Avocado Oil,Oils & Fats,17-494-5505,Dabjam,14,75,10,0.0,2024-10-04,2025-01-25,2024-07-01,591 Maple Junction,65,62,Active,需要補貨
+63-162-9244,Eggplant,Fruits & Vegetables,58-945-2944,Vimbo,49,89,65,0.0,2024-05-24,2024-08-11,2024-05-17,04 Rockefeller Terrace,37,48,Active,需要補貨
+91-417-0366,Grapes,Fruits & Vegetables,28-442-2578,Riffwire,25,74,100,0.0,2024-06-07,2024-12-07,2024-12-04,1 Elmside Parkway,41,59,Discontinued,需要補貨
+60-311-5701,Sesame Oil,Oils & Fats,07-578-7055,Shuffledrive,39,78,97,0.0,2024-10-29,2024-10-19,2024-07-17,9 Meadow Vale Drive,54,89,Backordered,需要補貨
+22-266-9291,Sardines,Seafood,15-550-0171,Vinder,11,17,59,0.0,2024-07-20,2024-03-27,2024-04-08,111 David Hill,69,100,Backordered,需要補貨
+76-584-4790,Peanut Oil,Oils & Fats,58-213-1146,Twitterwire,21,52,80,0.0,2024-06-03,2024-11-04,2025-01-01,1170 Shasta Circle,49,37,Backordered,需要補貨
+82-948-2298,Kiwi,Fruits & Vegetables,53-749-6148,Topdrive,38,91,94,0.0,2024-07-12,2025-02-17,2024-11-21,555 Butternut Hill,53,87,Discontinued,需要補貨
+52-029-2382,Coconut Oil,Oils & Fats,16-474-4516,Brightdog,54,86,69,0.0,2024-11-26,2024-08-15,2024-04-08,08896 Evergreen Avenue,29,8,Discontinued,需要補貨
+48-289-0604,Vegetable Oil,Oils & Fats,94-261-1193,Browseblab,18,72,71,0.0,2024-05-05,2024-08-12,2024-06-20,5 Colorado Park,25,81,Active,需要補貨
+73-010-8323,Tuna,Seafood,80-622-6587,Tagcat,16,34,89,0.0,2024-12-26,2024-02-27,2024-04-29,811 Dapin Center,35,52,Backordered,需要補貨
+06-068-6793,Buttermilk,Dairy,94-958-6101,Twitterbeat,39,80,68,0.0,2024-07-20,2024-08-06,2024-08-15,25 Nancy Place,46,54,Discontinued,需要補貨
+56-054-8664,Lemon,Fruits & Vegetables,53-247-1844,Centimia,59,82,69,0.0,2024-05-04,2024-03-25,2024-03-03,01 Straubel Hill,30,34,Discontinued,需要補貨
+95-449-1286,Egg (Chicken),Dairy,18-260-7354,Realfire,10,17,70,0.0,2024-12-29,2024-12-23,2024-09-08,1 Jackson Pass,100,63,Backordered,需要補貨
+42-495-7698,Sushi Rice,Grains & Pulses,93-625-4768,Latz,10,11,29,0.0,2025-02-13,2024-10-08,2024-07-22,91 Gateway Pass,29,72,Backordered,需要補貨
+83-727-0814,Basmati Rice,Grains & Pulses,79-656-1990,Yodo,11,87,64,0.0,2024-08-30,2024-06-08,2024-06-05,28 Boyd Pass,29,6,Active,需要補貨
+87-391-9658,Corn Oil,Oils & Fats,51-054-1226,Centizu,26,100,13,0.0,2024-11-23,2024-09-18,2025-01-07,92486 Laurel Alley,45,45,Discontinued,需要補貨
+44-782-1395,Raw Sugar,Grains & Pulses,54-132-9762,Flipopia,72,72,68,0.0,2024-09-29,2024-06-26,2024-11-17,365 Vera Terrace,39,78,Active,需要補貨
+12-828-1063,Mozzarella Cheese,Dairy,48-707-5857,Buzzdog,36,82,85,0.0,2024-04-28,2024-03-29,2024-08-05,018 Oxford Crossing,27,67,Discontinued,需要補貨
+53-667-4109,Onion,Fruits & Vegetables,40-800-4739,Voolith,16,75,42,0.0,2024-07-23,2024-03-21,2024-05-24,992 East Point,22,46,Active,需要補貨
+74-404-0582,Cherry,Fruits & Vegetables,31-628-6696,Jabbersphere,57,82,59,0.0,2024-09-10,2024-11-20,2024-06-11,07 Maple Wood Drive,44,57,Active,需要補貨
+58-229-1358,Cream,Dairy,66-883-2383,Bubblebox,21,24,2,0.0,2024-04-05,2024-09-11,2024-09-28,1 Lillian Plaza,87,36,Backordered,需要補貨
+35-031-1497,Green Coffee,Beverages,84-835-1656,Linklinks,20,68,20,0.0,2025-01-09,2024-07-04,2024-11-02,581 Oneill Crossing,38,51,Active,需要補貨
+51-000-8113,Green Tea,Beverages,56-825-0880,Vidoo,24,27,35,0.0,2024-10-14,2025-01-31,2024-11-20,51369 Dawn Hill,49,58,Active,需要補貨
+93-571-7294,Sushi Rice,Grains & Pulses,77-842-0920,Quire,78,94,7,0.0,2024-09-06,2024-11-03,2024-05-22,76 Fisk Park,69,40,Backordered,需要補貨
+74-818-3306,Spinach,Fruits & Vegetables,75-536-2986,Eabox,45,70,98,0.0,2024-08-10,2024-07-27,2024-05-09,62 Thackeray Center,25,39,Backordered,需要補貨
+60-198-7050,Green Tea,Beverages,27-493-6787,Photobug,26,59,54,0.0,2024-08-10,2024-11-24,2024-03-19,5306 Arkansas Avenue,92,49,Active,需要補貨
+95-262-6208,Black Tea,Beverages,66-227-1125,Devshare,19,78,90,0.0,2024-12-24,2024-04-15,2024-07-29,44662 American Plaza,72,84,Discontinued,需要補貨
+02-484-0206,Short Grain Rice,Grains & Pulses,62-011-9357,Quatz,64,97,91,0.0,2024-11-25,2024-08-20,2024-08-02,60 Main Pass,48,100,Active,需要補貨
+08-226-5155,Bell Pepper,Fruits & Vegetables,64-584-7898,Zava,49,93,15,0.0,2024-04-27,2024-05-01,2024-04-27,81503 Graedel Plaza,52,31,Backordered,需要補貨
+81-573-0943,Egg (Chicken),Dairy,07-754-2313,Topiclounge,22,58,2,0.0,2025-02-07,2024-06-28,2024-11-14,20 Marcy Circle,33,68,Active,需要補貨
+86-273-9377,White Rice,Grains & Pulses,38-330-5543,Eimbee,18,86,20,0.0,2024-12-26,2024-12-04,2024-11-29,1 Hollow Ridge Park,64,34,Discontinued,需要補貨
+88-304-2855,Pineapple,Fruits & Vegetables,59-570-2020,Brainverse,20,51,33,0.0,2024-04-03,2025-01-24,2025-02-12,0 Delladonna Place,80,41,Active,需要補貨
+40-902-1995,Asparagus,Fruits & Vegetables,86-879-7811,Zoomzone,46,88,20,0.0,2024-10-08,2024-12-08,2024-04-01,1519 Delaware Court,59,79,Backordered,需要補貨
+50-329-3360,Wild Rice,Grains & Pulses,85-594-2570,Topdrive,19,77,66,0.0,2024-11-07,2025-02-16,2024-08-25,72 Crownhardt Circle,62,100,Active,需要補貨
+03-441-4252,Yogurt,Dairy,11-430-6041,Wordpedia,12,83,93,0.0,2024-10-27,2024-06-28,2024-07-24,6 Bobwhite Alley,22,9,Backordered,需要補貨
+97-093-4278,Buttermilk,Dairy,38-200-4863,Twitterlist,69,98,89,0.0,2024-10-29,2024-04-09,2024-06-01,467 Dexter Pass,29,34,Discontinued,需要補貨
+50-329-3145,Milk,Dairy,88-418-3855,Jatri,12,54,48,0.0,2024-11-06,2024-12-20,2024-04-21,591 Maple Wood Drive,31,88,Backordered,需要補貨
+69-834-2874,Oatmeal Biscuit,Bakery,51-600-6076,Skajo,28,62,81,0.0,2024-03-27,2024-06-25,2024-10-07,39 Oxford Drive,28,30,Discontinued,需要補貨
+19-854-3663,Watermelon,Fruits & Vegetables,72-509-7548,Dabjam,13,88,11,0.0,2024-11-19,2024-05-05,2024-12-14,4 Dakota Avenue,100,52,Backordered,需要補貨
+42-175-1648,Pomegranate,Fruits & Vegetables,67-272-8844,Browsetype,81,87,15,0.0,2025-01-08,2025-01-25,2024-09-09,72778 Loftsgordon Center,94,10,Backordered,需要補貨
+56-657-4387,White Bread,Bakery,78-629-7560,Meevee,61,77,45,0.0,2024-03-21,2024-02-29,2024-06-22,5 Lyons Street,51,48,Backordered,需要補貨
+05-720-8792,Carrot,Fruits & Vegetables,33-265-4588,Linkbridge,80,91,36,0.0,2024-03-24,2024-07-08,2024-10-26,2 Northview Avenue,81,74,Active,需要補貨
+84-151-2114,Brown Rice,Grains & Pulses,79-704-1471,Avamm,39,57,54,0.0,2024-12-06,2024-03-06,2024-08-11,12 Rigney Street,77,32,Active,需要補貨
+02-034-6209,Sour Cream,Dairy,34-724-1913,Yodel,22,43,3,0.0,2025-02-01,2024-07-26,2024-10-08,96 Brown Drive,45,87,Backordered,需要補貨
+19-021-5024,Broccoli,Fruits & Vegetables,75-369-5047,Rhyzio,47,63,86,0.0,2024-05-19,2025-02-13,2024-05-07,4 Heffernan Lane,76,29,Active,需要補貨
+07-846-4804,Jasmine Rice,Grains & Pulses,30-605-2164,Tagcat,20,25,73,0.0,2024-10-08,2024-07-02,2024-09-25,2 Fair Oaks Pass,78,1,Discontinued,需要補貨
+52-797-6961,Tilapia,Seafood,75-793-8978,Plajo,46,80,88,0.0,2024-09-19,2024-06-07,2024-06-17,13799 Quincy Park,62,22,Discontinued,需要補貨
+72-970-0239,Sesame Oil,Oils & Fats,64-752-3122,Divanoodle,85,86,21,0.0,2024-06-30,2024-07-24,2024-07-18,73966 Pond Trail,78,53,Backordered,需要補貨
+03-940-0630,Sunflower Oil,Oils & Fats,49-762-8263,Skibox,23,43,75,0.0,2024-11-08,2024-10-31,2024-04-03,27408 Burning Wood Street,91,86,Discontinued,需要補貨
+32-270-1385,Greek Yogurt,Fruits & Vegetables,81-072-8266,Quaxo,28,38,23,0.0,2024-10-28,2024-12-15,2024-08-08,0500 Calypso Pass,48,56,Backordered,需要補貨
+00-842-9790,Egg (Goose),Dairy,37-079-2530,Oba,65,94,4,0.0,2024-07-31,2025-01-30,2024-12-28,53894 Myrtle Place,66,36,Backordered,需要補貨
+92-837-8839,Vegetable Oil,Oils & Fats,95-484-3134,Yoveo,23,71,32,0.0,2024-04-14,2025-01-16,2024-08-18,95 Lerdahl Park,63,23,Discontinued,需要補貨
+68-732-5919,Jasmine Rice,Grains & Pulses,07-500-2023,Eimbee,26,83,24,0.0,2025-02-07,2024-10-29,2024-05-17,56 Bonner Point,75,12,Backordered,需要補貨
+37-064-7275,Robusta Coffee,Beverages,63-522-2633,Skiptube,20,42,45,0.0,2024-03-22,2024-06-25,2024-09-22,149 Lawn Way,72,28,Discontinued,需要補貨
+43-193-9915,Mozzarella Cheese,Dairy,23-931-2988,Roodel,55,58,6,0.0,2025-01-17,2024-07-12,2024-09-23,61 Transport Parkway,48,17,Discontinued,需要補貨
+57-394-4703,White Tea,Beverages,52-130-3457,Agivu,81,83,36,0.0,2024-10-26,2025-01-07,2024-10-16,38 Banding Lane,74,86,Backordered,需要補貨
+07-679-1199,Onion,Fruits & Vegetables,75-406-6250,Wikizz,20,65,61,0.0,2024-07-04,2024-07-10,2024-10-15,1991 Kropf Way,51,78,Active,需要補貨
+36-383-3677,Corn Oil,Oils & Fats,88-020-6814,Centizu,32,38,23,0.0,2024-06-16,2024-05-29,2025-02-02,7 Anzinger Lane,52,11,Discontinued,需要補貨
+96-209-1739,Evaporated Milk,Dairy,82-930-7733,Miboo,70,81,75,0.0,2024-09-08,2024-02-27,2024-02-29,779 Ridgeway Street,24,54,Backordered,需要補貨
+86-978-6666,Whole Wheat Flour,Grains & Pulses,43-979-2253,Dabjam,38,43,28,0.0,2024-10-01,2024-07-26,2024-09-15,21343 Brentwood Circle,34,54,Backordered,需要補貨
+84-624-0201,Bread Flour,Grains & Pulses,25-769-3792,Skaboo,71,77,30,0.0,2024-07-17,2024-11-09,2025-01-20,9 Eastlawn Crossing,34,57,Backordered,需要補貨
+45-634-0679,Haddock,Seafood,29-542-9338,Rhybox,98,100,34,0.0,2024-10-13,2024-02-28,2024-08-27,9 Anhalt Trail,53,20,Active,需要補貨
+93-014-4256,Green Beans,Fruits & Vegetables,37-599-8579,BlogXS,19,92,41,0.0,2025-01-05,2025-01-11,2024-10-13,6 Bay Road,51,79,Active,需要補貨
+24-989-3302,Coconut,Fruits & Vegetables,89-159-0852,Eazzy,85,90,16,0.0,2024-05-25,2024-06-03,2024-07-30,736 Redwing Parkway,61,80,Backordered,需要補貨
+73-117-6105,Brown Rice,Grains & Pulses,74-729-7466,Skipfire,44,48,77,0.0,2024-08-23,2024-09-17,2025-01-23,955 4th Road,67,79,Discontinued,需要補貨
+53-710-7630,Rice Flour,Grains & Pulses,46-171-9624,Livetube,25,95,71,0.0,2024-06-25,2024-07-09,2025-01-14,996 Thierer Center,24,76,Backordered,需要補貨
+66-312-5511,Anchovies,Seafood,99-553-6838,Skipfire,44,97,76,0.0,2024-05-27,2024-04-10,2024-12-15,959 Dorton Pass,80,33,Discontinued,需要補貨
+34-369-7712,Apricot,Fruits & Vegetables,95-241-9348,Fivebridge,55,96,40,0.0,2024-05-16,2024-05-11,2024-06-06,0 Lerdahl Parkway,23,47,Discontinued,需要補貨
+47-441-7682,Digestive Biscuit,Bakery,90-998-1236,Vimbo,40,91,24,0.0,2024-07-29,2024-12-12,2024-11-30,4247 David Crossing,28,47,Discontinued,需要補貨
+77-959-1018,Lettuce,Fruits & Vegetables,00-912-3545,Gigabox,22,22,65,0.0,2025-01-15,2024-04-30,2024-06-12,03 Ryan Circle,62,78,Backordered,需要補貨
+57-101-0060,Whole Wheat Flour,Grains & Pulses,40-070-5881,Topicstorm,59,73,86,0.0,2025-02-13,2025-01-01,2024-09-11,78919 East Crossing,32,56,Backordered,需要補貨
+92-152-5820,Black Tea,Beverages,50-747-2259,Jaloo,18,36,53,0.0,2024-05-12,2024-05-01,2024-06-24,0920 Monica Pass,65,100,Active,需要補貨
+65-854-9364,Black Rice,Grains & Pulses,64-800-4141,BlogXS,30,34,96,0.0,2024-11-04,2024-12-19,2024-04-22,752 Mccormick Way,61,13,Backordered,需要補貨
+60-747-8704,Papaya,Fruits & Vegetables,93-793-4398,Twitterwire,97,97,71,0.0,2024-07-12,2024-09-29,2024-08-22,561 Pennsylvania Way,53,31,Active,需要補貨
+85-835-3445,Egg (Goose),Dairy,13-433-4930,Gigashots,50,93,37,0.0,2025-01-11,2024-03-02,2024-05-12,288 Fair Oaks Place,78,79,Backordered,需要補貨
+66-716-8221,Cheddar Cheese,Dairy,67-024-9832,LiveZ,70,96,35,0.0,2025-02-08,2024-06-24,2025-01-17,54 Weeping Birch Lane,63,84,Backordered,需要補貨
+01-026-2772,Blueberries,Fruits & Vegetables,20-532-0144,Buzzbean,40,61,47,0.0,2024-08-28,2024-06-11,2024-05-27,3 Bunting Point,76,10,Discontinued,需要補貨
+80-039-1261,Strawberries,Fruits & Vegetables,37-994-7932,Skimia,26,97,12,0.0,2024-09-25,2024-11-28,2024-06-12,1 Havey Park,94,58,Discontinued,需要補貨
+48-427-0551,Arabica Coffee,Beverages,01-900-4509,Jetpulse,13,55,77,0.0,2024-10-17,2024-12-16,2024-11-03,2 7th Center,67,68,Backordered,需要補貨
+02-575-1980,Plum,Fruits & Vegetables,61-100-8296,Yambee,11,58,32,0.0,2024-02-28,2024-07-09,2024-11-24,34832 Autumn Leaf Terrace,99,94,Active,需要補貨
+33-670-6797,Mackerel,Seafood,74-032-7560,Wikido,45,56,64,0.0,2024-07-14,2024-08-26,2024-07-05,2869 Hudson Drive,35,82,Discontinued,需要補貨
+06-340-6856,Wild Rice,Grains & Pulses,11-005-7835,Podcat,41,56,12,0.0,2024-05-06,2024-11-25,2024-02-29,84 Rusk Terrace,93,88,Active,需要補貨
+17-274-6898,Whole Wheat Bread,Bakery,34-738-1209,Photobug,36,53,92,0.0,2024-07-07,2024-06-01,2024-03-22,657 Texas Street,67,43,Backordered,需要補貨
+79-569-8856,Vegetable Oil,Oils & Fats,04-854-7165,Digitube,51,87,86,0.0,2024-04-01,2024-05-19,2024-06-11,03643 Oakridge Lane,24,83,Backordered,需要補貨
+00-534-9775,Black Coffee,Beverages,79-955-6260,Tagpad,87,91,23,0.0,2024-12-29,2024-05-23,2024-08-17,68 Dakota Center,90,75,Backordered,需要補貨
+94-355-3070,Tilapia,Seafood,73-393-9432,Jabbercube,14,52,80,0.0,2024-07-26,2024-07-13,2024-07-23,116 Spaight Park,64,17,Discontinued,需要補貨
+05-425-0746,Onion,Fruits & Vegetables,23-450-0301,Gabspot,50,68,90,0.0,2024-12-12,2024-05-09,2024-06-05,49884 Brickson Park Plaza,40,13,Discontinued,需要補貨
+88-807-8431,Haddock,Seafood,66-563-9462,Eire,11,87,43,0.0,2025-01-02,2024-06-06,2025-02-09,2 Russell Alley,86,91,Active,需要補貨
+75-927-9108,Cabbage,Fruits & Vegetables,27-406-7972,Topdrive,24,32,17,0.0,2024-09-29,2024-06-17,2024-07-02,43 Washington Street,55,72,Discontinued,需要補貨
+65-780-5622,Butter Biscuit,Bakery,69-460-9770,InnoZ,74,81,41,0.0,2025-02-05,2024-05-02,2024-05-27,65 Forster Way,51,67,Active,需要補貨
+45-250-4679,Bread Flour,Grains & Pulses,80-328-4990,Dazzlesphere,54,78,81,0.0,2024-05-02,2024-11-23,2024-07-05,49148 Meadow Ridge Way,41,63,Backordered,需要補貨
+45-317-9731,Palm Oil,Oils & Fats,05-779-0378,Wordware,44,83,78,0.0,2024-07-08,2025-01-07,2024-08-20,70156 7th Junction,46,4,Discontinued,需要補貨
+15-905-7750,Apricot,Fruits & Vegetables,48-176-1622,Skinix,42,61,52,0.0,2024-12-02,2025-01-31,2024-09-29,36687 Maple Avenue,86,99,Backordered,需要補貨
+68-973-8812,Sweet Potato,Fruits & Vegetables,31-955-7362,Yodo,44,77,45,0.0,2024-07-27,2024-06-22,2024-05-24,55 Cherokee Circle,89,64,Discontinued,需要補貨
+28-986-8001,Pomegranate,Fruits & Vegetables,37-281-2537,Kwideo,65,69,4,0.0,2024-08-14,2024-06-15,2024-10-13,4 Old Shore Avenue,80,26,Active,需要補貨
+27-495-1912,Potato,Fruits & Vegetables,34-667-8907,Thoughtbridge,26,63,88,0.0,2024-05-09,2024-02-29,2024-05-24,12710 Gulseth Circle,84,70,Active,需要補貨
+77-937-1108,White Sugar,Grains & Pulses,41-007-0132,Twimm,39,83,21,0.0,2024-12-31,2024-04-23,2024-04-12,01 Hansons Crossing,73,88,Active,需要補貨
+47-221-2470,Pomegranate,Fruits & Vegetables,30-780-7583,Teklist,17,45,44,0.0,2024-07-25,2024-04-03,2024-10-10,60 Messerschmidt Pass,37,16,Active,需要補貨
+89-388-3239,Grapes,Fruits & Vegetables,28-521-7083,Centizu,54,88,43,0.0,2025-02-12,2024-05-24,2024-04-19,4346 Columbus Way,81,77,Backordered,需要補貨
+82-931-7126,Asparagus,Fruits & Vegetables,67-596-1997,Vitz,34,95,18,0.0,2024-10-14,2024-10-17,2024-05-12,856 School Plaza,41,26,Discontinued,需要補貨
+24-143-4957,Canola Oil,Oils & Fats,29-968-4976,Katz,25,97,63,0.0,2024-10-22,2024-06-22,2024-08-15,685 Independence Junction,72,23,Discontinued,需要補貨
+26-456-1992,Tilapia,Seafood,60-159-3514,Geba,56,59,87,0.0,2025-01-26,2024-12-23,2024-07-29,1792 Crownhardt Street,65,45,Active,需要補貨
+00-366-9496,Grapes,Fruits & Vegetables,40-515-1141,Kimia,30,66,28,0.0,2024-08-09,2025-02-08,2024-12-28,898 Rowland Trail,63,98,Active,需要補貨
+27-269-5260,Pineapple,Fruits & Vegetables,54-724-8610,Rhyloo,14,81,65,0.0,2024-11-17,2024-03-15,2024-10-22,1661 Springview Terrace,74,84,Active,需要補貨
+13-673-7016,Peach,Fruits & Vegetables,78-726-6352,Youfeed,47,67,57,0.0,2024-12-04,2024-07-22,2025-02-23,04 Hagan Crossing,36,48,Backordered,需要補貨
+85-212-2729,Egg (Turkey),Dairy,58-226-6435,Browsecat,42,94,79,0.0,2024-12-17,2024-12-21,2024-05-16,93 Longview Junction,61,92,Backordered,需要補貨
+99-048-8310,Tomato,Fruits & Vegetables,70-453-8646,Demimbu,32,49,73,0.0,2024-07-06,2024-04-22,2024-05-27,43 Lakewood Junction,80,36,Discontinued,需要補貨
+63-874-9747,Orange,Fruits & Vegetables,22-506-4911,Oloo,36,59,90,0.0,2024-07-08,2024-12-09,2024-11-11,183 Buell Park,25,60,Discontinued,需要補貨
+58-946-5152,Bread Flour,Grains & Pulses,42-201-4328,Avaveo,11,77,7,0.0,2024-10-26,2024-11-05,2024-07-10,06 Lake View Trail,77,46,Backordered,需要補貨
+65-867-4029,Peach,Fruits & Vegetables,70-591-9841,Livepath,40,83,50,0.0,2024-06-05,2024-09-03,2024-06-16,36124 Carberry Junction,92,50,Active,需要補貨
+20-031-0532,Mango,Fruits & Vegetables,35-835-8848,Oyoloo,32,63,92,0.0,2024-11-17,2024-07-25,2024-11-09,8239 Laurel Way,84,34,Discontinued,需要補貨
+33-378-1365,Egg (Goose),Dairy,31-483-9201,Tagchat,50,66,1,0.0,2024-10-22,2024-12-07,2025-02-04,23560 Talmadge Center,76,73,Active,需要補貨
+71-015-9181,Pomegranate,Fruits & Vegetables,56-196-9896,Tagopia,22,35,55,0.0,2024-08-30,2024-08-27,2024-10-26,62238 Mallory Place,41,27,Active,需要補貨
+14-115-8371,Chocolate Biscuit,Bakery,80-833-3051,Yakitri,23,76,70,0.0,2025-01-07,2024-09-19,2024-09-01,40 Cody Pass,97,38,Backordered,需要補貨
+83-568-3475,Halibut,Seafood,10-950-0546,Camimbo,35,72,70,0.0,2024-04-17,2024-04-04,2025-02-10,29150 Farmco Crossing,74,15,Backordered,需要補貨
+79-884-8810,Cucumber,Fruits & Vegetables,14-108-0409,Dabtype,12,93,29,0.0,2025-02-20,2024-12-06,2024-08-15,546 Declaration Place,45,12,Backordered,需要補貨
+19-377-5021,Mackerel,Seafood,34-014-5873,Skynoodle,91,96,90,0.0,2025-02-14,2024-08-11,2024-12-24,884 Sloan Drive,90,75,Backordered,需要補貨
+39-913-2999,Evaporated Milk,Dairy,74-119-8973,Centimia,23,99,97,0.0,2024-06-09,2024-04-06,2024-04-10,15 Oriole Park,68,76,Discontinued,需要補貨
+40-630-1431,Cherry,Fruits & Vegetables,61-040-9004,Voomm,29,66,21,0.0,2024-10-29,2024-07-11,2024-11-07,8119 Homewood Drive,74,93,Discontinued,需要補貨
+80-020-8041,Black Rice,Grains & Pulses,66-684-1941,Wordware,11,58,26,0.0,2024-06-06,2024-12-03,2024-07-08,662 Vernon Point,49,34,Active,需要補貨
+44-634-8292,Whole Wheat Flour,Grains & Pulses,48-557-5036,Quatz,60,69,64,0.0,2025-02-23,2024-03-09,2025-01-02,46 Orin Drive,51,6,Active,需要補貨
+49-579-4325,Ricotta Cheese,Dairy,98-558-5813,Eadel,64,95,62,0.0,2024-05-24,2024-08-22,2024-05-17,6 Anniversary Circle,55,1,Discontinued,需要補貨
+42-134-9798,Canola Oil,Oils & Fats,16-869-7328,Omba,19,80,87,0.0,2024-10-11,2024-10-23,2024-12-30,0087 Bluejay Plaza,33,38,Backordered,需要補貨
+11-891-8213,Peanut Oil,Oils & Fats,25-741-5987,Tagopia,38,62,47,0.0,2024-12-02,2024-12-12,2024-11-13,13 Westport Hill,41,34,Discontinued,需要補貨
+89-335-0155,Brown Rice,Grains & Pulses,83-780-4531,Fivebridge,46,81,47,0.0,2024-09-05,2024-09-11,2025-01-16,9 Kipling Road,48,48,Active,需要補貨
+91-426-3204,Haddock,Seafood,86-184-4829,Geba,67,71,4,0.0,2024-12-19,2024-04-14,2024-07-08,269 Dakota Trail,76,34,Backordered,需要補貨
+89-922-4773,Whole Wheat Flour,Grains & Pulses,99-455-0707,Mudo,39,53,64,0.0,2024-06-22,2024-07-02,2024-12-27,11 Thackeray Hill,92,8,Active,需要補貨
+74-234-0628,Almond Flour,Grains & Pulses,49-559-7092,Shuffledrive,12,56,92,0.0,2024-05-08,2024-12-15,2024-05-13,2 Veith Crossing,56,6,Active,需要補貨
+44-368-7112,Corn Oil,Oils & Fats,85-978-7855,Devbug,28,32,71,0.0,2024-12-22,2024-05-02,2024-12-06,82 Hintze Court,32,49,Discontinued,需要補貨
+47-548-6500,Onion,Fruits & Vegetables,27-061-4764,Devpulse,20,93,37,0.0,2024-10-20,2024-03-07,2024-12-25,06 Shopko Pass,23,2,Discontinued,需要補貨
+12-342-4482,Trout,Seafood,71-300-8176,Topicblab,67,83,90,0.0,2024-10-27,2024-09-30,2024-08-29,374 Blue Bill Park Point,66,77,Active,需要補貨
+16-187-5729,Black Tea,Beverages,79-366-7207,Zoombeat,45,58,84,0.0,2025-01-06,2024-03-21,2024-03-30,22555 Macpherson Plaza,90,67,Active,需要補貨
+06-655-5498,Wild Rice,Grains & Pulses,89-574-3430,Kayveo,72,82,52,0.0,2024-08-03,2024-07-09,2024-09-28,8569 Bashford Court,51,95,Backordered,需要補貨
+24-975-4231,Green Beans,Fruits & Vegetables,99-145-4924,Jayo,31,61,28,0.0,2024-03-10,2024-07-09,2024-08-17,62494 Longview Drive,55,70,Active,需要補貨
+25-522-6043,Gouda Cheese,Dairy,29-122-7037,Kazu,71,93,75,0.0,2024-10-09,2024-08-19,2025-02-03,890 Eggendart Pass,77,58,Discontinued,需要補貨
+63-918-8253,Mango,Fruits & Vegetables,94-157-1762,Devpulse,53,98,23,0.0,2025-02-24,2024-07-04,2024-09-29,917 Westerfield Terrace,41,84,Backordered,需要補貨
+57-167-0669,Haddock,Seafood,30-934-3251,Rhybox,19,99,78,0.0,2024-11-21,2025-02-17,2024-12-30,1005 Lyons Junction,29,54,Discontinued,需要補貨
+67-984-5368,Parmesan Cheese,Dairy,39-714-7313,Yakidoo,52,56,34,0.0,2024-09-27,2024-10-04,2024-07-28,0 Fordem Place,31,69,Backordered,需要補貨
+79-350-5841,Jasmine Rice,Grains & Pulses,81-676-3345,Gabvine,33,44,89,0.0,2024-03-15,2024-09-05,2024-04-17,75 Cascade Avenue,93,19,Discontinued,需要補貨
+48-789-9187,Peach,Fruits & Vegetables,95-944-5323,Browsetype,45,79,95,0.0,2024-12-06,2024-06-26,2024-11-15,41 Stephen Crossing,84,62,Backordered,需要補貨
+21-809-7115,White Rice,Grains & Pulses,57-774-4116,Tagcat,80,86,50,0.0,2024-05-05,2024-07-22,2025-02-24,3053 Sachs Center,46,69,Discontinued,需要補貨
+04-637-8815,Apricot,Fruits & Vegetables,60-959-6355,Zoonder,90,91,62,0.0,2024-11-24,2024-11-27,2024-11-24,537 Maple Alley,34,72,Active,需要補貨
+58-005-5343,Cucumber,Fruits & Vegetables,83-401-2709,Youbridge,38,94,87,0.0,2024-05-27,2024-05-03,2024-08-21,43211 Lakeland Place,89,100,Discontinued,需要補貨
+45-050-4720,Black Rice,Grains & Pulses,98-791-5014,Voonder,18,78,43,0.0,2025-01-04,2024-07-05,2024-03-13,7 Ridge Oak Pass,85,97,Active,需要補貨
+87-104-0187,Whole Wheat Flour,Grains & Pulses,41-881-1166,Rhyloo,86,100,78,0.0,2024-04-06,2024-05-28,2025-02-05,0 Moose Lane,52,91,Backordered,需要補貨
+85-806-8672,Black Tea,Beverages,44-646-7502,Kare,35,88,87,0.0,2024-04-05,2024-10-12,2024-11-21,24 South Trail,39,62,Active,需要補貨
+54-281-3746,Green Beans,Fruits & Vegetables,08-824-4585,Viva,26,70,52,0.0,2024-09-07,2024-03-10,2024-11-03,00 Ridgeway Plaza,36,10,Discontinued,需要補貨
+35-257-9312,Parmesan Cheese,Dairy,35-927-4986,Photospace,80,100,48,0.0,2024-08-18,2024-10-12,2024-04-06,9463 Northland Court,100,28,Backordered,需要補貨
+23-395-3157,Vegetable Oil,Oils & Fats,48-538-8538,Tagtune,41,66,50,0.0,2025-02-18,2024-07-30,2024-03-16,74 Sugar Plaza,55,74,Backordered,需要補貨
+46-083-7058,Haddock,Seafood,26-730-0925,Devshare,61,91,40,0.0,2025-01-08,2024-08-27,2024-06-09,21530 Prentice Place,34,76,Active,需要補貨
+68-436-1268,Egg (Duck),Dairy,10-694-6636,Aivee,70,92,74,0.0,2024-11-30,2024-08-17,2024-07-11,1 Mockingbird Parkway,95,26,Backordered,需要補貨
+79-494-2472,Green Beans,Fruits & Vegetables,04-391-8892,Kanoodle,42,48,18,0.0,2025-01-09,2024-04-19,2024-04-23,1615 Bellgrove Crossing,39,57,Active,需要補貨
+69-578-7930,Brown Rice,Grains & Pulses,37-728-5274,Flipbug,44,67,31,0.0,2024-07-14,2024-03-18,2024-06-05,83291 Hansons Crossing,44,72,Discontinued,需要補貨
+21-650-9319,White Bread,Bakery,73-445-3017,Jazzy,42,88,95,0.0,2024-03-28,2025-01-28,2024-04-24,4 Hagan Court,67,94,Backordered,需要補貨
+99-894-4351,White Sugar,Grains & Pulses,45-602-6533,Devpoint,29,54,54,0.0,2024-10-27,2025-02-24,2024-12-25,185 Saint Paul Road,58,63,Backordered,需要補貨
+63-168-6018,Cucumber,Fruits & Vegetables,01-853-2191,Bubblemix,60,63,81,0.0,2025-01-26,2024-10-03,2024-05-01,0847 Artisan Hill,74,31,Active,需要補貨
+13-900-9016,Bell Pepper,Fruits & Vegetables,63-969-9608,Meetz,89,96,94,0.0,2024-06-10,2025-01-06,2024-09-19,521 Burning Wood Trail,38,96,Discontinued,需要補貨
+89-673-1543,Digestive Biscuit,Bakery,43-679-7350,Lajo,72,78,1,0.0,2024-11-10,2024-03-28,2025-01-03,297 Petterle Way,85,30,Discontinued,需要補貨
+56-937-8675,Cream,Dairy,37-996-3243,Trilith,62,91,14,0.0,2024-09-21,2024-05-31,2024-12-08,668 Claremont Place,41,77,Discontinued,需要補貨
+14-836-2894,Apple,Fruits & Vegetables,82-157-4299,Jabbersphere,44,92,92,0.0,2024-03-08,2025-01-11,2024-09-25,2 Hooker Terrace,41,61,Active,需要補貨
+87-903-3486,Peanut Oil,Oils & Fats,90-378-8463,Twitterbeat,21,25,39,0.0,2024-07-30,2024-09-10,2024-02-29,99 Twin Pines Alley,79,30,Active,需要補貨
+34-709-9237,Carrot,Fruits & Vegetables,66-680-8738,Gigaclub,61,81,99,0.0,2024-10-27,2024-03-13,2024-04-24,1509 Hoard Circle,26,76,Discontinued,需要補貨
+34-538-1180,Sour Cream,Dairy,40-907-4937,Voonder,29,39,80,0.0,2024-05-29,2024-11-03,2024-04-06,19 Aberg Trail,23,85,Backordered,需要補貨
+38-390-2115,Potato,Fruits & Vegetables,12-433-6490,Rhyzio,42,69,54,0.0,2025-01-19,2024-03-06,2024-03-01,3 Del Mar Point,43,96,Active,需要補貨
+29-377-7040,Short Grain Rice,Grains & Pulses,59-979-6740,Brightdog,22,77,15,0.0,2024-04-11,2024-05-29,2024-07-29,9431 Clarendon Pass,68,46,Active,需要補貨
+82-231-4245,Wild Rice,Grains & Pulses,96-177-4040,Kayveo,32,91,80,0.0,2024-10-18,2024-08-28,2025-01-16,77 Monument Court,69,80,Discontinued,需要補貨
+63-936-0145,Plum,Fruits & Vegetables,69-415-3675,Thoughtbeat,22,56,72,0.0,2024-04-09,2024-06-08,2024-12-03,95 Kingsford Terrace,70,39,Discontinued,需要補貨
+22-778-3553,Cheddar Cheese,Dairy,49-590-1752,Quaxo,36,77,49,0.0,2024-04-10,2024-10-24,2025-02-09,0782 Dapin Avenue,30,84,Active,需要補貨
+37-610-1999,Halibut,Seafood,19-985-9694,Wikizz,14,67,65,0.0,2024-03-14,2024-10-19,2024-10-19,3 John Wall Point,71,94,Discontinued,需要補貨
+09-618-2842,White Sugar,Grains & Pulses,68-415-1025,Yambee,38,82,17,0.0,2024-12-29,2024-03-21,2024-08-06,642 Arizona Point,52,47,Discontinued,需要補貨
+55-680-0982,Green Tea,Beverages,57-412-5368,Jetpulse,64,66,28,0.0,2024-05-28,2025-01-14,2024-08-19,0 Sutteridge Trail,25,52,Discontinued,需要補貨
+43-851-9440,Lime,Fruits & Vegetables,67-674-0287,Camido,14,75,19,0.0,2024-12-24,2024-05-11,2024-03-04,4033 Sloan Hill,100,84,Backordered,需要補貨
+14-331-3739,Avocado Oil,Oils & Fats,87-159-6467,Voolith,24,89,27,0.0,2024-04-10,2024-10-15,2024-03-28,8 Thackeray Drive,99,1,Discontinued,需要補貨
+28-146-2641,Parmesan Cheese,Dairy,82-995-0739,BlogXS,38,67,66,0.0,2024-04-01,2024-12-21,2024-04-08,73 Graedel Street,35,24,Discontinued,需要補貨
+86-692-2312,Avocado Oil,Oils & Fats,77-783-4107,Dazzlesphere,30,48,52,0.0,2024-06-11,2024-12-07,2024-04-30,00616 Manitowish Parkway,22,78,Active,需要補貨
+28-044-4102,Papaya,Fruits & Vegetables,93-358-1118,Yakijo,19,28,83,0.0,2024-11-26,2024-03-01,2024-08-27,309 Burning Wood Center,91,73,Discontinued,需要補貨
